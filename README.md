@@ -3,6 +3,8 @@
 Interactive companion to the report (International Finance, VNP). English and Vietnamese, with an EN/VI button.
 All numbers come from `assumptions.yaml` through `model.py`, the same engine used for the PDFs, the Excel model, the slides and the term sheet.
 
+**Live app:** https://ifm-vgbf.streamlit.app/
+
 ## Run on your computer
 
 ```bash

@@ -1,0 +1,194 @@
+# VIFC Green Bond Facility (VGBF) — single source of numbers
+# Every number used in the Excel model, the Streamlit app, the three PDFs, the slide deck,
+# the term sheet and the Project Hub comes from this file.
+# type: observed   = real data, with source and date
+# type: assumption = illustrative assumption (Giả định minh họa), with its basis
+# Market date: 25/11/2026 unless stated.
+
+deal:
+  bond_usd:
+    value: 150000000
+    type: assumption
+    basis: "Institutional size above the USD 100m threshold in the group's brief; ADB (2018) shows fixed green-bond costs rise sharply below USD 100m."
+  n_projects:
+    value: 6
+    type: assumption
+    basis: "Six mid-scale renewable projects (C&I rooftop solar portfolios, onshore wind, battery storage). Each loan is the size of one onshore guaranteed green bond: Verdant VND 792bn (2026), BECIS VND 660bn (2026)."
+  tenor_years:
+    value: 7
+    type: assumption
+    basis: "Seven-year bullet bond; within the 7-20 year range of recent Vietnamese green bonds (FiinRatings, VIOD forum 03/12/2026)."
+  pcg_coverage:
+    value: 0.30
+    type: assumption
+    basis: "Partial credit guarantee covering the first 30% of losses on the pool (principal and interest), provided by an AA-rated development guarantor (hypothetical; GuarantCo-type)."
+  recovery_rate:
+    value: 0.40
+    type: assumption
+    basis: "Recovery on a defaulted project loan, after enforcing security over the plant and its revenue accounts."
+
+market:
+  ust7:
+    value: 0.0474
+    type: observed
+    source: "US Treasury 7-year par yield, 25/11/2026 (US Treasury / FRED DGS7)."
+  ust5:
+    value: 0.0465
+    type: observed
+    source: "US Treasury 5-year par yield, 25/11/2026 (FRED DGS5)."
+  vgb5:
+    value: 0.0422
+    type: observed
+    source: "Vietnam government bond 5-year auction yield, 25/11/2026 (VBMA Weekly Report 23-27/11/2026)."
+  vgb10:
+    value: 0.0438
+    type: observed
+    source: "Vietnam government bond 10-year auction yield, 25/11/2026 (VBMA Weekly Report 23-27/11/2026)."
+  spot_sell:
+    value: 26030
+    type: observed
+    source: "Vietcombank USD selling rate, VBMA Weekly Report 23-27/11/2026 (VND per USD)."
+  spot_buy:
+    value: 25650
+    type: observed
+    source: "Vietcombank USD buying rate, VBMA Weekly Report 23-27/11/2026 (VND per USD)."
+  vnd_funding_cost:
+    value: 0.073
+    type: observed
+    source: "Average VND funding cost stated in China Construction Bank (Vietnam) lending-rate notice effective 25/11/2026."
+  vnd_dep_2025:
+    value: 0.0334
+    type: observed
+    source: "SBV central rate rose 3.34% in 2025 to 24,977.2 (GSO/NSO Statistical Yearbook 2025)."
+  vnd_dep_2024:
+    value: 0.0503
+    type: observed
+    source: "Average interbank USD/VND rate rose 5.03% in 2024 (SBV Annual Report 2024)."
+  green_vnd_2025_bn:
+    value: 3407
+    type: observed
+    source: "VND green and sustainability bonds issued in 2025: VND 3,407bn in 5 deals (FiinRatings, Vietnam Green Bond Report, Sept 2026)."
+  green_vnd_2024_bn:
+    value: 10325.1
+    type: observed
+    source: "VND 10,325.1bn in 6 deals in 2024 (same report)."
+  ccdr_need_bn:
+    value: 368
+    type: observed
+    source: "World Bank Vietnam CCDR (07/2022): USD 368bn of additional investment through 2040, of which USD 184bn private."
+  ccdr_private_bn:
+    value: 184
+    type: observed
+    source: "World Bank Vietnam CCDR (07/2022), private share."
+
+onshore:
+  bank_rate:
+    value: 0.105
+    type: assumption
+    basis: "Seven-year VND project loan, floating: between the 9.6% medium/long-term reference of CCB Vietnam (25/11/2026) and the 11.5% first-year rate in a market survey (Báo Đấu thầu, 22/11/2026)."
+  bank_fee:
+    value: 0.005
+    type: assumption
+    basis: "Upfront arrangement fee of 0.50% of the loan."
+
+pricing:
+  spread_plain:
+    value: 0.0375
+    type: assumption
+    basis: "Credit spread over US Treasuries for an unenhanced pool of mid-size projects. Vietnam is one notch below investment grade and its issuers 'still pay high-yield prices' (FiinRatings DCM 1H2026); a 10-year sovereign USD bond was discussed at about 7% (Reuters 15/09/2026), about 2.15% over the 10-year UST of 4.85%."
+  spread_enhanced:
+    value: 0.025
+    type: assumption
+    basis: "With the 30% first-loss guarantee the pool gains about two rating notches (IMF WP/25/2: partial guarantees give limited uplift, Ghana 2015 40% guarantee = 2 notches) but stays near the sovereign ceiling: about 0.35% above the sovereign's 2.15%."
+  greenium:
+    value: 0.0001
+    type: assumption
+    basis: "Green premium of 1 basis point: the global greenium fell below 1 bp in 2025 (IFC-Amundi, Emerging Market Green Bonds 2026)."
+  pcg_fee:
+    value: 0.01
+    type: assumption
+    basis: "1.00% a year on the guaranteed amount; development-bank guarantee fees run 0.50%-1.65% (IFAD PCG framework 2026, comparing ADB, AfDB, IBRD)."
+  underwriting_fee:
+    value: 0.005
+    type: assumption
+    basis: "Arranger and underwriting fee of 0.50% of the issue, paid once at issue."
+  fixed_issue_usd:
+    value: 1200000
+    type: assumption
+    basis: "One-off legal, listing, rating, prospectus, roadshow and green certification costs; includes USD 150,000 for the second-party opinion and Decision 21 certification (IMF 2023: an SPO costs USD 20,000-30,000; OECD 2017: reviews cost USD 10,000-100,000)."
+  review_usd:
+    value: 150000
+    type: assumption
+    basis: "Part of the one-off costs paid for external review (SPO and taxonomy certification); used in the policy-package scenario."
+  running_usd:
+    value: 250000
+    type: assumption
+    basis: "Yearly trustee, paying agent, listing, rating surveillance, impact report and post-issuance verification."
+  wht_rate:
+    value: 0.05
+    type: observed
+    source: "Foreign contractor tax: 5% CIT on interest, including bond interest, paid to foreign organisations (Decree 320/2025/ND-CP Art. 12; Circular 20/2026/TT-BTC). No VIFC exemption for bond interest found in Decree 324/2025."
+  facility_margin:
+    value: 0.005
+    type: assumption
+    basis: "On-lending margin of the Facility over its all-in USD funding cost; pays the servicing team and a return to the sponsor."
+  hedge_margin:
+    value: 0.005
+    type: assumption
+    basis: "Onshore dealer margin and credit charge on a 7-year USD/VND cross-currency swap, added to the funding differential. Long-tenor VND hedges are thin: TCX executed only USD 11m of VND in 2025 (TCX Impact Report 2025)."
+
+vehicle:
+  opex_usd:
+    value: 450000
+    type: assumption
+    basis: "Yearly cost of the Facility's team in VIFC-HCMC: credit, servicing, impact reporting, compliance."
+  cit_vifc:
+    value: 0.10
+    type: observed
+    source: "10% CIT for 30 years on income from new projects in VIFC priority sectors, with up to 4 years' exemption and 50% off for 9 more years (Decree 324/2025/ND-CP Art. 7.1.a). Green and ESG debt instruments are a priority sector (Decree 323/2025/ND-CP, Appendix item 2.a)."
+  cit_standard:
+    value: 0.20
+    type: observed
+    source: "Standard corporate income tax rate (Law on Corporate Income Tax 67/2025/QH15)."
+
+scenarios:
+  hedge_grid:
+    value: [0.015, 0.02, 0.025, 0.0306, 0.035, 0.04, 0.045]
+    type: assumption
+    basis: "Range of 7-year hedge costs for the sensitivity chart; 3.06% is the base case."
+  dep_grid:
+    value: [0, 0.02, 0.0334, 0.0503, 0.07]
+    type: assumption
+    basis: "Yearly VND depreciation paths for an unhedged USD loan: none, mild, 2025 actual, 2024 actual, stress."
+  stress_hedge_add:
+    value: 0.01
+    type: assumption
+    basis: "Stress: the hedge margin rises by 1.00% if long-tenor hedging dries up."
+  stress_spread_add:
+    value: 0.005
+    type: assumption
+    basis: "Stress: investors demand 0.50% more after a sovereign or sector rating action."
+
+# Decision 06/12/2026: 7-year tenor; FX design = option 3 (pooled hedging channel) as the main design;
+# the other three FX routes are kept as compared alternatives (base / REDESIGN / extension).
+options:
+  pooled_hedge_target:
+    value: 0.02
+    type: assumption
+    basis: "Option 3 target: 7-year hedge cost achieved by pooling the six projects' USD 150m need into one competitive tender among onshore banks, with a TCX-type development fund taking part of the long-tenor risk. A target that needs concessional support, not today's market price (3.06%)."
+  vnd_note_premium_grid:
+    value: [0, 0.01, 0.02]
+    type: assumption
+    basis: "Option 1 (VND-denominated, USD-settled bond): extra yield foreign investors may demand for bearing VND risk, on top of the VND funding cost plus the enhanced credit spread."
+  ust10:
+    value: 0.0485
+    type: observed
+    source: "US Treasury 10-year par yield, 25/11/2026 (FRED DGS10); also cited with the Reuters 15/09/2026 sovereign discussion."
+  long_spread_add:
+    value: 0.0025
+    type: assumption
+    basis: "10-year sensitivity only: extra credit spread investors demand for three more years of risk."
+  long_hedge_add:
+    value: 0.0025
+    type: assumption
+    basis: "10-year sensitivity only: extra dealer margin on a 10-year USD/VND swap, which is scarcer than a 7-year one."

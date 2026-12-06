@@ -1,0 +1,157 @@
+lang_button: "🇻🇳 Tiếng Việt"
+app_title: "🌿 VIFC Green Bond Facility (VGBF)"
+eyebrow: "INTERNATIONAL FINANCE · VNP · FINAL GROUP PROJECT"
+hero_title: "Bridging Vietnam's green financing gap: a credit-enhanced international green bond through VIFC-HCMC"
+hero_desc: >-
+  VGB Bank, a hypothetical VIFC member bank, pools six mid-size renewable projects into one USD 150,000,000 seven-year green bond
+  with a 30% first-loss guarantee, and tenders the projects' currency hedge as one block among onshore banks.
+group: "Group: Trực · Thảo · Nghi · Nhung · Hoàng"
+date_line: "Presentation: Sunday 27/12/2026 · market data as of 25/11/2026"
+map_title: "🗺️ Map of the app"
+map_body: |
+  - **🏠 Overview**: the problem, the product, the workflow and our recommendation, on one page.
+  - **📽️ Presentation**: link to the slide deck and the speaker script for each slide.
+  - **💻 Application**: an interactive calculator. Move the sliders on the left and every table and chart updates.
+  - **📦 Materials**: the three guides, the Excel model, the term sheet and the explainer.
+tabs: ["🏠 Overview", "📽️ Presentation", "💻 Application", "📦 Materials"]
+sub: ["Cost stack", "Four FX routes", "Hedge sensitivity", "7 vs 10 years", "Defaults", "VGB Bank"]
+crumb_overview: "Start here · the whole project on one page"
+crumb_slides: "For the presentation on 27/12 · 15 minutes, five speakers"
+crumb_app: "Report section 2.3 · numbers change with the sliders on the left"
+crumb_materials: "Everything submitted on 27/12"
+
+sb_title: "Inputs"
+sb_note: "Base values come from assumptions.yaml. Values are in % a year."
+sb_reset: "↺ Reset to base case"
+sb_market: "Market"
+sb_credit: "Credit"
+sb_bank: "Bank loan and VGB Bank"
+sb_policy: "Policy and pooled hedge"
+in:
+  ust7: ["US Treasury 7-year yield (%)", "Observed 25/11/2026. Enters the coupon and leaves again through the hedge."]
+  vnd_funding_cost: ["VND funding cost (%)", "Observed bank funding cost. The hedge cost is this minus the US yield, plus a margin."]
+  hedge_margin: ["Dealer hedge margin (%)", "Assumption: the swap bank's margin and credit charge on a seven-year swap."]
+  guarantee: ["30% first-loss guarantee", "Switch off to see the Facility without credit enhancement."]
+  spread_enhanced: ["Credit spread with guarantee (%)", "Assumption based on guaranteed precedents and the sovereign spread."]
+  spread_plain: ["Credit spread without guarantee (%)", "Assumption: an unrated pool of mid-size projects."]
+  pcg_fee: ["Guarantee fee (% of the guaranteed amount)", "Assumption: development guarantors charge 0.50–1.65%."]
+  bank_rate: ["Onshore bank loan rate (%)", "Assumption: seven-year floating VND project loan."]
+  facility_margin: ["VGB Bank margin (%)", "Assumption: on-lending margin that pays VGB Bank's team."]
+  exempt: ["Contractor-tax exemption on coupons", "Policy proposal: no 5% foreign contractor tax on VIFC green bond coupons."]
+  pooled_hedge_target: ["Pooled hedge target, option 3 (%)", "Target cost of the pooled tender with a TCX-type fund; not a market price."]
+
+kpi:
+  vnd: ["VGBF cost in VND terms", "USD all-in cost plus the hedge: what the developer really pays a year."]
+  bank: ["Onshore bank loan", "Floating VND loan, rate plus the upfront fee spread over seven years."]
+  gap: ["Gap vs bank loan", "Positive = the Facility is dearer. Percentage points a year."]
+  be: ["Break-even hedge cost", "The hedge cost at which the Facility costs the same as the bank loan."]
+pill_vnd: "fixed for 7 years"
+pill_bank: "floating"
+pill_gap_bad: "dearer today"
+pill_gap_good: "cheaper"
+pill_be: "today {h}"
+
+ov_problem_title: "😟 The problem"
+ov_problem: |
+  A developer building **USD {{r.loan_usd}}** of rooftop solar has plants that run 20–25 years.
+  - **Size**: too small to issue a bond that international funds will buy.
+  - **Rating**: unrated, so investors would ask {{p%.spread_plain}} over US Treasuries.
+  - **Currency**: it earns VND, while foreign money comes in dollars.
+  - **Market**: onshore green bonds were only VND {{p.green_vnd_2025_bn}} billion in 2025 (FiinRatings).
+ov_solution_title: "💡 The solution: three pillars"
+ov_solution: |
+  - **Scale**: VGB Bank pools six projects into one USD {{p.bond_usd}} green bond listed in the VIFC.
+  - **Rating**: a development guarantor covers the first {{p%.pcg_coverage}} of losses; the spread falls to {{p%.spread_enhanced}}.
+  - **Currency**: a pooled hedge tender among onshore banks, with a TCX-type fund; swaps stay onshore (Decree 329).
+ov_workflow_title: "🔁 How the money moves"
+ov_statement: >-
+  <b>Our recommendation: PILOT, under three conditions.</b> Today the Facility costs {{r%.vnd_allin}} against
+  {{r%.bank_allin}} for a bank loan. With the pooled hedge at {{p%.pooled_hedge_target}} and the tax exemption it costs
+  {{r%.opt3_vnd}}. GO when the VIFC confirms in writing, the hedge tender brings two banks at or below break-even, and a guarantor
+  commits. No hedge: REDESIGN as a VND-denominated note. No guarantor: NO-GO.
+
+sl_open: "📽️ Open the slide deck"
+
+stack_intro: "The yearly cost of the Facility, layer by layer, as a share of the amount borrowed. The sliders and switches on the left change it."
+stack:
+  spread: "Credit spread over US Treasuries"
+  coupon: "Coupon"
+  pcg: "Guarantee fee"
+  issue: "Issue costs (spread over 7 years)"
+  running: "Running costs"
+  wht: "Contractor-tax gross-up"
+  margin: "VGB Bank margin"
+  usd_allin: "All-in cost in USD"
+  hedge: "Hedge (VND funding − UST + margin)"
+  vnd_allin: "All-in cost in VND terms"
+  bank_allin: "Onshore bank loan"
+  gap: "Gap vs bank loan"
+  gap_vnd: "Gap per project per year (VND)"
+col_line: "Line"
+col_value: "Value"
+bank_short: "Bank loan"
+stack_cip: "Covered interest parity: the hedge costs the funding difference of {diff} plus a margin, so the US rate cancels. The Facility wins only if its spread and costs are smaller than the bank's own margin of {margin}."
+
+opt_intro: "Four ways to handle the currency, in one table. Option 3 is the main design; each other route has a role."
+opt:
+  o0: "Market hedge: each project hedges alone"
+  o1: "Option 1: VND-denominated bond (no premium)"
+  o2: "Option 2: USD-linked revenue"
+  o3: "Option 3: pooled hedge + tax exemption"
+  r0: "Base case"
+  r1: "REDESIGN if no hedge"
+  r2: "Later extension (roadmap stage 3)"
+  r3: "Main design"
+col_route: "Route"
+col_cost: "Cost in VND terms"
+col_gap: "Gap vs bank loan"
+col_role: "Role"
+opt_why: |
+  **Why option 3?** It keeps all three pillars and attacks the real bottleneck, the hedge price.
+  Option 1 moves the currency risk to investors, who charge for it. Option 2 is cheapest, but rests on an unverified legal point and a narrow client base.
+  The {{p%.pooled_hedge_target}} hedge is a target that needs a development fund's support, not a market price.
+
+hedge_intro: "Move the hedge cost and see where the Facility meets the bank loan."
+hedge_axis: "Hedge cost (% a year)"
+today: "today"
+target: "pooled target"
+hedge_be: "Break-even hedge: **{be}**. Today: **{today}**. The hedge must fall by **{cut}**."
+unhedged_title: "**Unhedged dollar loan**: the developer pays the USD cost plus the VND depreciation."
+col_dep: "VND depreciation a year"
+
+tenor_intro: "Seven years is our choice; ten years is a sensitivity."
+tenor:
+  t7: "7 years (chosen)"
+  t10: "10 years, same spread"
+  t10r: "10 years, +0.25% spread and hedge margin"
+  coupon: "Coupon"
+  vnd: "Cost in VND terms"
+  bank: "Bank loan"
+  gap: "Gap vs bank loan"
+  be_free: "Break-even hedge with tax exemption"
+  shock_gap: "Gap if bank rates rise 2.5% from year 3"
+tenor_why: "The middle column looks cheaper only because the model keeps the VND funding cost fixed. The right-hand column is the realistic ten-year case, so ten to fifteen years go in stage 3 of the roadmap."
+
+credit_intro: "Each default loses USD {loss} after recovery. The guarantee covers USD {cap}, so it absorbs {k} defaults."
+col_k: "Defaults"
+col_loss: "Total loss (USD)"
+col_guar: "Paid by guarantor"
+col_inv: "Lost by investors"
+col_invpct: "Investor loss, % of bond"
+
+bank_intro: "Would a real bank do this? VGB Bank's yearly economics in USD."
+vb:
+  income: "Margin income"
+  opex: "Operating cost"
+  pretax: "Profit before tax"
+  after_vifc: "Profit after VIFC tax (10%)"
+  after_std: "Profit after standard tax (20%)"
+  saving7: "Tax saved over 7 years"
+  be: "Break-even margin"
+  arranger: "One-off arranging fee"
+  guarantor: "Guarantor's fee income a year"
+bank_note: "Thin but positive. The VIFC tax rate helps VGB Bank but is too small to change the borrower's price."
+
+mt_hub: "🗂️ Open the Project Hub"
+mt_missing: "not found: copy it into materials/"
+footer: "VGB Bank, the guarantor, the TCX-type fund and the six projects are hypothetical. Real organisations are cited only as precedents or sources. All numbers come from assumptions.yaml through model.py."

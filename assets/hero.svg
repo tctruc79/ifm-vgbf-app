@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" role="img" aria-label="Isometric illustration of solar panels, a wind turbine and a green bond certificate">
+  <path d="M20 150 L180 70 L340 150 L180 230 Z" fill="#cfe3bd"/>
+  <path d="M20 150 L180 230 L180 236 L20 156 Z" fill="#9cc66a"/>
+  <path d="M340 150 L180 230 L180 236 L340 156 Z" fill="#6f9c43"/>
+  <g stroke="#173b2b" stroke-width="1">
+    <path d="M60 150 L110 125 L140 140 L90 165 Z" fill="#1d6a8a"/>
+    <path d="M70 146 L120 121 M80 151 L130 126 M100 130 L120 140 M85 137 L105 147" stroke="#9cc6da" stroke-width="0.8"/>
+    <path d="M90 165 L90 171 M140 140 L140 146 M60 150 L60 156" stroke="#173b2b"/>
+    <path d="M115 175 L165 150 L195 165 L145 190 Z" fill="#1d6a8a"/>
+    <path d="M125 171 L175 146 M135 176 L185 151" stroke="#9cc6da" stroke-width="0.8"/>
+  </g>
+  <g>
+    <path d="M248 160 L252 160 L251 70 L249 70 Z" fill="#eef6e8" stroke="#173b2b" stroke-width="1"/>
+    <circle cx="250" cy="70" r="4" fill="#173b2b"/>
+    <path d="M250 70 L250 22 L254 26 Z" fill="#eef6e8" stroke="#173b2b" stroke-width="1"/>
+    <path d="M250 70 L291 94 L285 96 Z" fill="#eef6e8" stroke="#173b2b" stroke-width="1"/>
+    <path d="M250 70 L209 94 L212 89 Z" fill="#eef6e8" stroke="#173b2b" stroke-width="1"/>
+  </g>
+  <g transform="translate(212 118)">
+    <path d="M0 40 L56 12 L96 32 L40 60 Z" fill="#f7fcf3" stroke="#173b2b" stroke-width="1"/>
+    <path d="M12 38 L52 18 M18 42 L66 18 M24 46 L60 28" stroke="#6f9c43" stroke-width="1.4"/>
+    <circle cx="62" cy="38" r="6" fill="#9cc66a" stroke="#55702a"/>
+  </g>
+  <g fill="#e3c26b" stroke="#7a5a14" stroke-width="1">
+    <ellipse cx="300" cy="150" rx="12" ry="6"/><ellipse cx="300" cy="144" rx="12" ry="6"/><ellipse cx="300" cy="138" rx="12" ry="6"/>
+  </g>
+  <text x="18" y="24" font-family="Montserrat, Arial" font-size="12" font-weight="700" fill="#55702a" letter-spacing="2">VGBF</text>
+</svg>

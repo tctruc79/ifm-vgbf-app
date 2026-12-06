@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#55702a"
+backgroundColor = "#eef6e8"
+secondaryBackgroundColor = "#e1edd0"
+textColor = "#173b2b"
+font = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

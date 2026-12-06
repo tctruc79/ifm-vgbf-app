@@ -1,0 +1,158 @@
+lang_button: "🇬🇧 English"
+app_title: "🌿 VIFC Green Bond Facility (VGBF)"
+eyebrow: "TÀI CHÍNH QUỐC TẾ · VNP · ĐỒ ÁN NHÓM CUỐI KỲ"
+hero_title: "Thu hẹp khoảng trống tài chính xanh của Việt Nam: trái phiếu xanh quốc tế có tăng cường tín dụng qua VIFC-HCMC"
+hero_desc: >-
+  VGB Bank, một ngân hàng thành viên VIFC giả định, gom sáu dự án năng lượng tái tạo quy mô vừa thành một trái phiếu xanh USD
+  150,000,000 kỳ hạn bảy năm có bảo lãnh tổn thất đầu tiên 30%, và gom nhu cầu phòng ngừa tỷ giá của các dự án thành một gói mời
+  thầu các ngân hàng trong nước.
+group: "Nhóm: Trực · Thảo · Nghi · Nhung · Hoàng"
+date_line: "Thuyết trình: Chủ nhật 27/12/2026 · số liệu thị trường ngày 25/11/2026"
+map_title: "🗺️ Bản đồ app"
+map_body: |
+  - **🏠 Tổng quan**: vấn đề, sản phẩm, quy trình và khuyến nghị của nhóm, trên một trang.
+  - **📽️ Thuyết trình**: liên kết tới bộ slide và kịch bản nói cho từng slide.
+  - **💻 Ứng dụng**: máy tính tương tác. Kéo các thanh trượt bên trái thì mọi bảng và biểu đồ cập nhật.
+  - **📦 Tài liệu**: ba tài liệu hướng dẫn, mô hình Excel, term sheet và bản giải thích.
+tabs: ["🏠 Tổng quan", "📽️ Thuyết trình", "💻 Ứng dụng", "📦 Tài liệu"]
+sub: ["Cấu phần chi phí", "Bốn cách xử lý tỷ giá", "Độ nhạy phòng ngừa", "7 so với 10 năm", "Vỡ nợ", "VGB Bank"]
+crumb_overview: "Bắt đầu ở đây · toàn bộ đồ án trên một trang"
+crumb_slides: "Cho buổi thuyết trình 27/12 · 15 phút, năm người nói"
+crumb_app: "Mục 2.3 của báo cáo · con số thay đổi theo các thanh trượt bên trái"
+crumb_materials: "Mọi tài liệu nộp ngày 27/12"
+
+sb_title: "Đầu vào"
+sb_note: "Giá trị gốc lấy từ assumptions.yaml. Đơn vị là % mỗi năm."
+sb_reset: "↺ Về kịch bản cơ sở"
+sb_market: "Thị trường"
+sb_credit: "Tín dụng"
+sb_bank: "Vay ngân hàng và VGB Bank"
+sb_policy: "Chính sách và phòng ngừa tập trung"
+in:
+  ust7: ["Lợi suất trái phiếu Mỹ 7 năm (%)", "Số liệu ngày 25/11/2026. Đi vào coupon rồi đi ra lại qua phí phòng ngừa."]
+  vnd_funding_cost: ["Chi phí vốn VND (%)", "Chi phí vốn ngân hàng quan sát được. Phí phòng ngừa bằng con số này trừ lợi suất Mỹ, cộng biên."]
+  hedge_margin: ["Biên phòng ngừa của ngân hàng (%)", "Giả định: biên và phí rủi ro tín dụng của ngân hàng hoán đổi cho hợp đồng bảy năm."]
+  guarantee: ["Bảo lãnh tổn thất đầu tiên 30%", "Tắt đi để xem Facility khi không có tăng cường tín dụng."]
+  spread_enhanced: ["Chênh lệch tín dụng khi có bảo lãnh (%)", "Giả định dựa trên các tiền lệ có bảo lãnh và chênh lệch của trái phiếu chính phủ."]
+  spread_plain: ["Chênh lệch tín dụng khi không có bảo lãnh (%)", "Giả định: một rổ dự án vừa chưa được xếp hạng."]
+  pcg_fee: ["Phí bảo lãnh (% số tiền được bảo lãnh)", "Giả định: các định chế bảo lãnh phát triển thu 0.50–1.65%."]
+  bank_rate: ["Lãi suất vay ngân hàng trong nước (%)", "Giả định: khoản vay dự án VND bảy năm, lãi thả nổi."]
+  facility_margin: ["Biên của VGB Bank (%)", "Giả định: biên cho vay lại để trả chi phí đội ngũ của VGB Bank."]
+  exempt: ["Miễn thuế nhà thầu trên coupon", "Đề xuất chính sách: không thu thuế nhà thầu nước ngoài 5% trên coupon trái phiếu xanh VIFC."]
+  pooled_hedge_target: ["Mục tiêu phòng ngừa tập trung, cách 3 (%)", "Chi phí mục tiêu của gói thầu chung có quỹ kiểu TCX; không phải giá thị trường."]
+
+kpi:
+  vnd: ["Chi phí VGBF quy ra VND", "Chi phí USD toàn bộ cộng phí phòng ngừa: số chủ đầu tư thực trả mỗi năm."]
+  bank: ["Vay ngân hàng trong nước", "Khoản vay VND thả nổi, lãi suất cộng phí trả trước chia đều bảy năm."]
+  gap: ["Chênh lệch so với vay ngân hàng", "Dương = Facility đắt hơn. Điểm phần trăm mỗi năm."]
+  be: ["Phí phòng ngừa hòa vốn", "Mức phí phòng ngừa mà tại đó Facility tốn bằng khoản vay ngân hàng."]
+pill_vnd: "cố định 7 năm"
+pill_bank: "thả nổi"
+pill_gap_bad: "hôm nay đắt hơn"
+pill_gap_good: "rẻ hơn"
+pill_be: "hôm nay {h}"
+
+ov_problem_title: "😟 Vấn đề"
+ov_problem: |
+  Một chủ đầu tư xây **USD {{r.loan_usd}}** điện mặt trời áp mái có nhà máy chạy 20–25 năm.
+  - **Quy mô**: quá nhỏ để phát hành trái phiếu mà quỹ quốc tế chịu mua.
+  - **Xếp hạng**: chưa được xếp hạng, nên nhà đầu tư sẽ đòi {{p%.spread_plain}} trên lợi suất trái phiếu Mỹ.
+  - **Đồng tiền**: doanh nghiệp thu VND, còn vốn nước ngoài đến bằng USD.
+  - **Thị trường**: trái phiếu xanh trong nước năm 2025 chỉ đạt {{p.green_vnd_2025_bn}} tỷ đồng (FiinRatings).
+ov_solution_title: "💡 Giải pháp: ba trụ cột"
+ov_solution: |
+  - **Quy mô**: VGB Bank gom sáu dự án thành một trái phiếu xanh USD {{p.bond_usd}} niêm yết tại VIFC.
+  - **Xếp hạng**: một định chế phát triển bảo lãnh {{p%.pcg_coverage}} tổn thất đầu tiên; chênh lệch tín dụng giảm còn {{p%.spread_enhanced}}.
+  - **Đồng tiền**: gói thầu phòng ngừa chung giữa các ngân hàng trong nước, có quỹ kiểu TCX; hợp đồng hoán đổi ở trong nước (Nghị định 329).
+ov_workflow_title: "🔁 Dòng tiền đi như thế nào"
+ov_statement: >-
+  <b>Khuyến nghị của nhóm: PILOT, với ba điều kiện.</b> Hôm nay Facility tốn {{r%.vnd_allin}} so với {{r%.bank_allin}} của khoản vay
+  ngân hàng. Với phòng ngừa tập trung ở mức {{p%.pooled_hedge_target}} và được miễn thuế, chi phí là {{r%.opt3_vnd}}. Triển khai khi
+  VIFC xác nhận bằng văn bản, gói thầu phòng ngừa có hai ngân hàng chào giá bằng hoặc thấp hơn mức hòa vốn, và có bên bảo lãnh cam kết.
+  Không có phòng ngừa: REDESIGN thành trái phiếu mệnh giá VND. Không có bên bảo lãnh: NO-GO.
+
+sl_open: "📽️ Mở bộ slide"
+
+stack_intro: "Chi phí mỗi năm của Facility, từng lớp một, tính theo tỷ lệ trên số tiền vay. Các thanh trượt và công tắc bên trái làm thay đổi nó."
+stack:
+  spread: "Chênh lệch tín dụng so với trái phiếu Mỹ"
+  coupon: "Coupon"
+  pcg: "Phí bảo lãnh"
+  issue: "Chi phí phát hành (chia đều 7 năm)"
+  running: "Chi phí duy trì"
+  wht: "Bù thuế nhà thầu"
+  margin: "Biên của VGB Bank"
+  usd_allin: "Chi phí toàn bộ bằng USD"
+  hedge: "Phòng ngừa (vốn VND − UST + biên)"
+  vnd_allin: "Chi phí toàn bộ quy ra VND"
+  bank_allin: "Vay ngân hàng trong nước"
+  gap: "Chênh lệch so với vay ngân hàng"
+  gap_vnd: "Chênh lệch mỗi dự án mỗi năm (VND)"
+col_line: "Dòng"
+col_value: "Giá trị"
+bank_short: "Vay ngân hàng"
+stack_cip: "Ngang giá lãi suất có phòng ngừa: phí phòng ngừa bằng chênh lệch chi phí vốn {diff} cộng biên, nên lãi suất Mỹ bị triệt tiêu. Facility chỉ thắng khi chênh lệch tín dụng và chi phí của nó nhỏ hơn biên của chính ngân hàng, {margin}."
+
+opt_intro: "Bốn cách xử lý tỷ giá, trong một bảng. Cách 3 là thiết kế chính; mỗi cách còn lại có một vai trò."
+opt:
+  o0: "Phòng ngừa thị trường: mỗi dự án tự phòng ngừa"
+  o1: "Cách 1: trái phiếu mệnh giá VND (không phần bù)"
+  o2: "Cách 2: doanh thu gắn USD"
+  o3: "Cách 3: phòng ngừa tập trung + miễn thuế"
+  r0: "Kịch bản cơ sở"
+  r1: "REDESIGN nếu không có phòng ngừa"
+  r2: "Mở rộng về sau (giai đoạn 3 của lộ trình)"
+  r3: "Thiết kế chính"
+col_route: "Cách"
+col_cost: "Chi phí quy ra VND"
+col_gap: "Chênh lệch so với vay ngân hàng"
+col_role: "Vai trò"
+opt_why: |
+  **Vì sao chọn cách 3?** Nó giữ cả ba trụ cột và đánh vào đúng nút thắt là giá phòng ngừa.
+  Cách 1 chuyển rủi ro tỷ giá cho nhà đầu tư, và họ đòi bù cho rủi ro đó. Cách 2 rẻ nhất, nhưng dựa vào một điểm pháp lý chưa xác minh và tệp khách hàng hẹp.
+  Mức phòng ngừa {{p%.pooled_hedge_target}} là mục tiêu cần sự hỗ trợ của quỹ phát triển, không phải giá thị trường.
+
+hedge_intro: "Kéo phí phòng ngừa để xem Facility gặp khoản vay ngân hàng ở đâu."
+hedge_axis: "Phí phòng ngừa (% mỗi năm)"
+today: "hôm nay"
+target: "mục tiêu tập trung"
+hedge_be: "Phí phòng ngừa hòa vốn: **{be}**. Hôm nay: **{today}**. Phí phòng ngừa phải giảm **{cut}**."
+unhedged_title: "**Vay USD không phòng ngừa**: chủ đầu tư trả chi phí USD cộng mức mất giá của VND."
+col_dep: "VND mất giá mỗi năm"
+
+tenor_intro: "Nhóm chọn bảy năm; mười năm là phân tích độ nhạy."
+tenor:
+  t7: "7 năm (đã chọn)"
+  t10: "10 năm, giữ nguyên chênh lệch"
+  t10r: "10 năm, +0.25% chênh lệch và biên phòng ngừa"
+  coupon: "Coupon"
+  vnd: "Chi phí quy ra VND"
+  bank: "Vay ngân hàng"
+  gap: "Chênh lệch so với vay ngân hàng"
+  be_free: "Phí phòng ngừa hòa vốn khi miễn thuế"
+  shock_gap: "Chênh lệch nếu lãi ngân hàng tăng 2.5% từ năm 3"
+tenor_why: "Cột giữa trông rẻ hơn chỉ vì mô hình giữ nguyên chi phí vốn VND. Cột bên phải là trường hợp mười năm thực tế, nên kỳ hạn mười đến mười lăm năm được đưa vào giai đoạn 3 của lộ trình."
+
+credit_intro: "Mỗi vụ vỡ nợ lỗ USD {loss} sau thu hồi. Bảo lãnh che USD {cap}, nên gánh được {k} vụ vỡ nợ."
+col_k: "Số vụ vỡ nợ"
+col_loss: "Tổng lỗ (USD)"
+col_guar: "Bên bảo lãnh trả"
+col_inv: "Nhà đầu tư mất"
+col_invpct: "Nhà đầu tư mất, % trái phiếu"
+
+bank_intro: "Một ngân hàng thật có làm việc này không? Hiệu quả mỗi năm của VGB Bank tính bằng USD."
+vb:
+  income: "Thu nhập từ biên"
+  opex: "Chi phí vận hành"
+  pretax: "Lợi nhuận trước thuế"
+  after_vifc: "Lợi nhuận sau thuế VIFC (10%)"
+  after_std: "Lợi nhuận sau thuế thông thường (20%)"
+  saving7: "Thuế tiết kiệm trong 7 năm"
+  be: "Biên hòa vốn"
+  arranger: "Phí thu xếp một lần"
+  guarantor: "Thu nhập phí của bên bảo lãnh mỗi năm"
+bank_note: "Mỏng nhưng dương. Thuế suất VIFC giúp VGB Bank nhưng quá nhỏ để thay đổi giá cho bên vay."
+
+mt_hub: "🗂️ Mở Project Hub"
+mt_missing: "không tìm thấy: hãy chép vào materials/"
+footer: "VGB Bank, bên bảo lãnh, quỹ kiểu TCX và sáu dự án đều là giả định. Tổ chức thật chỉ được trích dẫn như tiền lệ hoặc nguồn. Mọi con số lấy từ assumptions.yaml qua model.py."

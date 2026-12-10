@@ -128,15 +128,15 @@
   title: "Four ways to handle the currency; we chose one."
   en: >-
     We compared four routes. Hedging at today's market price costs {{r%.vnd_allin}}. Option one, a VND-denominated bond, moves the risk to
-    investors and costs at least {{r%.opt1_min_vnd}}. Option two, projects with dollar revenue, is cheapest at {{r%.opt2_vnd}}, but rests on
-    an unverified legal point and a narrow client base. Option three, the pooled hedging channel, keeps all three pillars and goes after
-    the real bottleneck, the hedge price. It is our main design; the others become our base case, fallback and later extension. Hoàng will
+    investors and costs at least {{r%.opt1_min_vnd}}. Option two, projects with dollar revenue, is cheapest at {{r%.opt2_vnd}}, but the law
+    allows dollar pricing only with export-processing buyers. Option three, the pooled hedging channel, is the only route that is legally
+    clear, open to every client and able to beat the bank; it goes after the real bottleneck, the hedge price. It is our main design; the others become our base case, fallback and later extension. Hoàng will
     now show the numbers.
   vi: >-
     Nhóm so sánh bốn cách. Phòng ngừa theo giá thị trường hôm nay tốn {{r%.vnd_allin}}. Cách một, trái phiếu mệnh giá VND, chuyển rủi ro cho
-    nhà đầu tư và tốn ít nhất {{r%.opt1_min_vnd}}. Cách hai, dự án có doanh thu USD, rẻ nhất với {{r%.opt2_vnd}}, nhưng dựa vào một điểm
-    pháp lý chưa xác minh và tệp khách hàng hẹp. Cách ba, kênh phòng ngừa tập trung, giữ cả ba trụ cột và đánh vào đúng nút thắt là giá
-    phòng ngừa. Đó là thiết kế chính; các cách còn lại thành kịch bản cơ sở, phương án dự phòng và hướng mở rộng. Sau đây Hoàng trình bày số liệu.
+    nhà đầu tư và tốn ít nhất {{r%.opt1_min_vnd}}. Cách hai, dự án có doanh thu USD, rẻ nhất với {{r%.opt2_vnd}}, nhưng luật chỉ cho định
+    giá bằng USD với bên mua là doanh nghiệp chế xuất. Cách ba, kênh phòng ngừa tập trung, là con đường duy nhất rõ pháp lý, mở cho mọi
+    khách hàng và có thể rẻ hơn ngân hàng; nó đánh vào đúng nút thắt là giá phòng ngừa. Đó là thiết kế chính; các cách còn lại thành kịch bản cơ sở, phương án dự phòng và hướng mở rộng. Sau đây Hoàng trình bày số liệu.
 - id: stack
   member: Member 4
   time: "1:00"
@@ -174,13 +174,13 @@
   en: >-
     Even before the hedge improves, the Facility sells something banks do not: a rate fixed for seven years. Corporate coupons have risen
     about 250 basis points in 18 months. If bank rates rise 2.5% from year three, the bank loan averages {{r%.bank_avg_shocked}} and the
-    Facility is {{pp.shock_saving}} cheaper. Why seven years and not ten? A realistic ten-year case costs {{r%.tenor10_real_vnd}}, and its
+    Facility is {{pp.shock_saving}} cheaper. Why seven years and not ten? A market-based ten-year case costs {{r%.tenor10_real_vnd}}, and its
     hedge is harder to find, so ten years is our later phase. VGB Bank itself earns USD {{r.fac_after_vifc}} a year after tax: thin, but
     positive. Member 5 will now cover the risks.
   vi: >-
     Ngay cả khi phòng ngừa chưa rẻ hơn, Facility bán thứ ngân hàng không có: lãi suất cố định bảy năm. Coupon doanh nghiệp đã tăng khoảng 250
     điểm cơ bản trong 18 tháng. Nếu lãi ngân hàng tăng 2.5% từ năm thứ ba, khoản vay ngân hàng bình quân {{r%.bank_avg_shocked}} và Facility
-    rẻ hơn {{pp.shock_saving}}. Vì sao bảy năm mà không mười? Trường hợp mười năm thực tế tốn {{r%.tenor10_real_vnd}}, và phòng ngừa mười
+    rẻ hơn {{pp.shock_saving}}. Vì sao bảy năm mà không mười? Trường hợp mười năm theo số liệu thị trường tốn {{r%.tenor10_real_vnd}}, và phòng ngừa mười
     năm khó mua hơn, nên mười năm là giai đoạn sau. Bản thân VGB Bank lãi USD {{r.fac_after_vifc}}/năm sau thuế: mỏng nhưng dương. Sau đây
     thành viên 5 trình bày rủi ro.
 - id: risks

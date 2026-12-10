@@ -234,20 +234,40 @@ def compute(p: dict) -> dict:
     r["opt3_fd_gap_free"] = r["opt3_hedge_rows"][2]["gap_free"]
 
     # ---- tenor sensitivity: 7 years (base) vs 10 years ----
-    def tenor_case(T2, ust, sp_add, hm_add):
+    def tenor_case(T2, ust, sp_add, vnd_add):
         q = dict(p); q["tenor_years"] = T2; q["ust7"] = ust
-        b = stack(q, spread_add=sp_add, hedge_margin=p["hedge_margin"] + hm_add)
-        f = stack(q, grossup=False, spread_add=sp_add, hedge_margin=p["hedge_margin"] + hm_add)
+        q["vnd_funding_cost"] = p["vnd_funding_cost"] + vnd_add       # VND term premium for longer money
+        b = stack(q, spread_add=sp_add)
+        f = stack(q, grossup=False, spread_add=sp_add)
         shocked = b["bank_allin"] + r["rate_shock"] * (T2 - 2) / T2
         return {"T": T2, "ust": ust, "coupon": b["coupon"], "vnd": b["vnd_allin"], "bank": b["bank_allin"],
                 "gap": b["gap"], "hedge": b["hedge"], "be_free": f["breakeven_hedge"],
                 "cut_free": b["hedge"] - f["breakeven_hedge"], "shock_gap": b["vnd_allin"] - shocked}
     r["tenor_rows"] = [tenor_case(T, p["ust7"], Fr(0), Fr(0)),
                        tenor_case(Fr(10), p["ust10"], Fr(0), Fr(0)),
-                       tenor_case(Fr(10), p["ust10"], p["long_spread_add"], p["long_hedge_add"])]
+                       tenor_case(Fr(10), p["ust10"], p["long_spread_add"], p["long_vnd_add"])]
     r["tenor10_real_vnd"] = r["tenor_rows"][2]["vnd"]
     r["tenor10_real_gap"] = r["tenor_rows"][2]["gap"]
     r["tenor10_real_be_free"] = r["tenor_rows"][2]["be_free"]
+    r["tenor10_real_cut_free"] = r["tenor_rows"][2]["cut_free"]
+    r["tenor10_real_hedge"] = r["tenor_rows"][2]["hedge"]
+    r["vnd_funding_10y"] = p["vnd_funding_cost"] + p["long_vnd_add"]
+    # ---- answers to the group's review (10/12/2026) ----
+    r["debt_service_usd_year"] = base["usd_allin"] * r["loan_usd"]          # bullet bond: interest only before year 7
+    r["dsra_usd"] = r["debt_service_usd_year"] * p["dsra_months"] / 12
+    r["dsra_vnd"] = base["vnd_allin"] * r["loan_vnd"] * p["dsra_months"] / 12
+    r["cfads_min_usd"] = r["debt_service_usd_year"] * p["dscr_min"]
+    r["wht_usd_project_year"] = r["wht_usd_year"] / n
+    r["wht_vnd_project_year"] = base["wht"] * r["loan_vnd"]
+    r["gap_no_bank_fee"] = base["vnd_allin"] - p["bank_rate"]
+    r["hedge_share_of_cost"] = base["hedge"] / base["vnd_allin"]
+    r["bond_vs_tcx_vnd_2025"] = B / 11000000
+    r["recovery_rows"] = []
+    for rec in (Fr("0.213"), p["recovery_rate"], Fr("0.656"), Fr("0.707"), Fr("0.795")):
+        loss = r["loan_usd"] * (1 - rec)
+        k = min(int(r["guaranteed_usd"] // loss), int(n))
+        r["recovery_rows"].append({"rec": rec, "loss": loss, "absorbed": k,
+                                   "first_loss_at": (k + 1) if k < n else None})
     return r
 
 

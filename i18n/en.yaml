@@ -42,7 +42,7 @@ in:
 
 kpi:
   vnd: ["VGBF cost in VND terms", "USD all-in cost plus the hedge: what the developer really pays a year."]
-  bank: ["Onshore bank loan", "Floating VND loan, rate plus the upfront fee spread over seven years."]
+  bank: ["Onshore bank loan", "Floating VND loan, reset every three months; rate plus the syndication or commitment fee (Circular 39/2016 Art. 14) spread over seven years."]
   gap: ["Gap vs bank loan", "Positive = the Facility is dearer. Percentage points a year."]
   be: ["Break-even hedge cost", "The hedge cost at which the Facility costs the same as the bank loan."]
 pill_vnd: "fixed for 7 years"
@@ -96,20 +96,20 @@ opt_intro: "Four ways to handle the currency, in one table. Option 3 is the main
 opt:
   o0: "Market hedge: each project hedges alone"
   o1: "Option 1: VND-denominated bond (no premium)"
-  o2: "Option 2: USD-linked revenue"
+  o2: "Option 2: USD-priced power (export-processing buyers only)"
   o3: "Option 3: pooled hedge + tax exemption"
   r0: "Base case"
-  r1: "REDESIGN if no hedge"
-  r2: "Later extension (roadmap stage 3)"
+  r1: "Fallback structure: verdict becomes REDESIGN if no hedge"
+  r2: "Later extension (stage 3), export-processing buyers only"
   r3: "Main design"
 col_route: "Route"
 col_cost: "Cost in VND terms"
 col_gap: "Gap vs bank loan"
 col_role: "Role"
 opt_why: |
-  **Why option 3?** It keeps all three pillars and attacks the real bottleneck, the hedge price.
-  Option 1 moves the currency risk to investors, who charge for it. Option 2 is cheapest, but rests on an unverified legal point and a narrow client base.
-  The {{p%.pooled_hedge_target}} hedge is a target that needs a development fund's support, not a market price.
+  **Why option 3?** It is the only route that is legally clear today, open to every client and able to beat the bank loan. It attacks the real bottleneck: the hedge is {{r%.hedge_share_of_cost}} of the cost and the hardest part to buy.
+  Option 1 moves the currency risk to investors, who charge for it. Option 2 is cheapest, but Vietnamese law bans pricing in foreign currency except with export-processing enterprises (Circular 32/2013 Art. 3 and 4.12).
+  The {{p%.pooled_hedge_target}} hedge is a target, not a market price: onshore banks write the swaps and a TCX-type fund takes part of the long-tenor risk from them.
 
 hedge_intro: "Move the hedge cost and see where the Facility meets the bank loan."
 hedge_axis: "Hedge cost (% a year)"
@@ -123,16 +123,23 @@ tenor_intro: "Seven years is our choice; ten years is a sensitivity."
 tenor:
   t7: "7 years (chosen)"
   t10: "10 years, same spread"
-  t10r: "10 years, +0.25% spread and hedge margin"
+  t10r: "10 years, market-based: +0.15% spread, +0.13% VND funding cost"
   coupon: "Coupon"
+  hedge: "Hedge cost"
   vnd: "Cost in VND terms"
   bank: "Bank loan"
   gap: "Gap vs bank loan"
   be_free: "Break-even hedge with tax exemption"
   shock_gap: "Gap if bank rates rise 2.5% from year 3"
-tenor_why: "The middle column looks cheaper only because the model keeps the VND funding cost fixed. The right-hand column is the realistic ten-year case, so ten to fifteen years go in stage 3 of the roadmap."
+tenor_why: "The middle column looks cheaper only because it keeps the VND funding cost fixed. The right-hand column takes both ten-year steps from market curves: the US investment-grade spread curve (FRED, 25/11/2026) and the Vietnam government bond curve (7y 4.34%, 10y 4.47%, 06/11/2026). Ten to fifteen years go in stage 3 of the roadmap."
 
 credit_intro: "Each default loses USD {loss} after recovery. The guarantee covers USD {cap}, so it absorbs {k} defaults."
+credit_rec_intro: "The recovery rate is a cautious assumption. The same test at benchmark recovery rates:"
+col_rec: "Recovery rate"
+col_bench: "Benchmark"
+col_lossper: "Loss per default (USD)"
+col_covered: "Defaults covered"
+rec_bench: ["Vietnam insolvency (Doing Business 2020)", "Model, cautious", "GEMs, energy loans", "GEMs, East Asia & Pacific", "Moody's, project finance"]
 col_k: "Defaults"
 col_loss: "Total loss (USD)"
 col_guar: "Paid by guarantor"

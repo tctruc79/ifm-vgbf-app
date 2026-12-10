@@ -13,7 +13,7 @@ deal:
   n_projects:
     value: 6
     type: assumption
-    basis: "Six mid-scale renewable projects (C&I rooftop solar portfolios, onshore wind, battery storage). Each loan is the size of one onshore guaranteed green bond: Verdant VND 792bn (2026), BECIS VND 660bn (2026)."
+    basis: "Six mid-scale renewable projects that are operating or reach commercial operation within year 1 (mainly C&I rooftop solar portfolios; battery storage only if near completion; wind only once operating, since onshore wind takes about 2.5 years to build). USD 25m each, a round figure close to the two recent guaranteed green financings in Vietnam: BECIS VND 660bn, c. USD 25.4m, bond plus loans (PIDG 26/11/2026) and Verdant VND 792bn, c. USD 30m, bond only (FiinRatings 23/07/2026). Using their average (USD 27,890,895.1210) moves the cost in VND terms by only 0.0291 pp."
   tenor_years:
     value: 7
     type: assumption
@@ -25,7 +25,15 @@ deal:
   recovery_rate:
     value: 0.40
     type: assumption
-    basis: "Recovery on a defaulted project loan, after enforcing security over the plant and its revenue accounts."
+    basis: "Conservative assumption for recovery on a defaulted project loan after enforcing security over the plant and its revenue accounts. Between Vietnam's insolvency recovery of 21.3 cents per dollar (World Bank Doing Business 2020) and 65.6%-81.5% for emerging-market energy and project-finance loans (GEMs 1994-2024: energy 65.6%, East Asia & Pacific 70.7%, all 72.9%; Moody's 1983-2018 project finance: 79.5%, Basel 81.5%). Used only for the default illustration, not in pricing."
+  dsra_months:
+    value: 6
+    type: assumption
+    basis: "Debt service reserve account funded at disbursement: six months of debt service, the standard minimum in project-finance rating criteria (GCR, Criteria for rating project finance transactions, para. 40)."
+  dscr_min:
+    value: 1.3
+    type: assumption
+    basis: "Minimum debt service coverage ratio for each project loan; contracted solar projects are typically sized at about 1.3x (CareEdge ratings of Indian solar projects, 13/03/2026)."
 
 market:
   ust7:
@@ -85,11 +93,11 @@ onshore:
   bank_rate:
     value: 0.105
     type: assumption
-    basis: "Seven-year VND project loan, floating: between the 9.6% medium/long-term reference of CCB Vietnam (25/11/2026) and the 11.5% first-year rate in a market survey (Báo Đấu thầu, 22/11/2026)."
+    basis: "Seven-year VND project loan, floating: base rate plus a fixed margin, reset every 3 months (Vietnamese banks reset every 1, 3, 6 or 12 months). 10.5% is the assumed 7-year average, between Techcombank's long-term base rates of 9.99%-10.80% by reset cycle (16/03/2026), the 9.6% medium/long-term reference of CCB Vietnam (25/11/2026) and the 11.5% first-year rate in a market survey (Báo Đấu thầu, 22/11/2026)."
   bank_fee:
     value: 0.005
     type: assumption
-    basis: "Upfront arrangement fee of 0.50% of the loan."
+    basis: "0.50% syndication arrangement fee or commitment fee, the fee types a Vietnamese bank may agree with a borrower under Circular 39/2016/TT-NHNN Art. 14 (a general upfront fee is not on that list). Low against international solar project loans (arrangement fees about 1.0%-3.0%, FG Capital Advisors), so it favours the bank loan slightly; without it the Facility's gap is 1.3229 pp."
 
 pricing:
   spread_plain:
@@ -175,7 +183,7 @@ options:
   pooled_hedge_target:
     value: 0.02
     type: assumption
-    basis: "Option 3 target: 7-year hedge cost achieved by pooling the six projects' USD 150m need into one competitive tender among onshore banks, with a TCX-type development fund taking part of the long-tenor risk. A target that needs concessional support, not today's market price (3.06%)."
+    basis: "Option 3 target: 7-year hedge cost achieved by pooling the six projects' USD 150m need into one competitive tender among onshore banks. Each onshore bank writes the swap with the project (Decree 329/2025) and passes part of its long-tenor USD/VND risk to a TCX-type development fund, which keeps currency risk on its own balance sheet, diversified over about 70 currencies (TCX Impact Report 2025, p.3), or subsidises the price. A target that needs concessional support, not today's market price (3.06%): TCX executed only USD 11m of VND in 2025 after MDB subsidies ran out (p.38)."
   vnd_note_premium_grid:
     value: [0, 0.01, 0.02]
     type: assumption
@@ -185,10 +193,10 @@ options:
     type: observed
     source: "US Treasury 10-year par yield, 25/11/2026 (FRED DGS10); also cited with the Reuters 15/09/2026 sovereign discussion."
   long_spread_add:
-    value: 0.0025
+    value: 0.0015
     type: assumption
-    basis: "10-year sensitivity only: extra credit spread investors demand for three more years of risk."
-  long_hedge_add:
-    value: 0.0025
+    basis: "10-year sensitivity only: extra credit spread for three more years, taken from the slope of the US investment-grade corporate curve on 25/11/2026: ICE BofA 5-7 year OAS 1.04% vs 7-10 year OAS 1.19% (FRED BAMLC3A0C57Y, BAMLC4A0C710Y). Scaling the 2.50% spread by the same relative step (14.4231%) would give 0.3606%."
+  long_vnd_add:
+    value: 0.0013
     type: assumption
-    basis: "10-year sensitivity only: extra dealer margin on a 10-year USD/VND swap, which is scarcer than a 7-year one."
+    basis: "10-year sensitivity only: VND term premium added to the VND funding cost, from the Vietnamese government bond curve: 7 years 4.34%, 10 years 4.47% on 06/11/2026 (Thời báo Ngân hàng, weekly review 2-6/11/2026). The dealer margin is kept at 0.50%; no source gives a separate margin for 10-year swaps."

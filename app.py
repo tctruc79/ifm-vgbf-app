@@ -300,7 +300,7 @@ with tab_app:
         st.markdown(T("tenor_intro"))
         names = [T("tenor.t7"), T("tenor.t10"), T("tenor.t10r")]
         rows = []
-        for key in ("coupon", "vnd", "bank", "gap", "be_free", "shock_gap"):
+        for key in ("coupon", "hedge", "vnd", "bank", "gap", "be_free", "shock_gap"):
             row = [L["tenor"][key]]
             for tr in R["tenor_rows"]:
                 row.append(pp(tr[key]) if key in ("gap", "shock_gap") else pct(tr[key]))
@@ -312,6 +312,9 @@ with tab_app:
         st.markdown(T("credit_intro", loss=fmt(R["loss_per_default"]), cap=fmt(R["guaranteed_usd"]), k=R["defaults_absorbed"]))
         table([[row["k"], fmt(row["loss"]), fmt(row["guarantor"]), fmt(row["investors"]), pct(row["inv_pct"])] for row in R["credit_rows"]],
               [T("col_k"), T("col_loss"), T("col_guar"), T("col_inv"), T("col_invpct")])
+        st.markdown(T("credit_rec_intro"))
+        table([[pct(x["rec"]), b, fmt(x["loss"]), x["absorbed"]] for x, b in zip(R["recovery_rows"], L["rec_bench"])],
+              [T("col_rec"), T("col_bench"), T("col_lossper"), T("col_covered")])
 
     with s5:  # VGB Bank
         st.markdown(T("bank_intro"))

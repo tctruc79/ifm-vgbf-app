@@ -43,7 +43,7 @@ in:
 
 kpi:
   vnd: ["Chi phí VGBF quy ra VND", "Chi phí USD toàn bộ cộng phí phòng ngừa: số chủ đầu tư thực trả mỗi năm."]
-  bank: ["Vay ngân hàng trong nước", "Khoản vay VND thả nổi, lãi suất cộng phí trả trước chia đều bảy năm."]
+  bank: ["Vay ngân hàng trong nước", "Khoản vay VND thả nổi, điều chỉnh mỗi ba tháng; lãi suất cộng phí thu xếp hợp vốn hoặc phí cam kết (Thông tư 39/2016 Điều 14) chia đều bảy năm."]
   gap: ["Chênh lệch so với vay ngân hàng", "Dương = Facility đắt hơn. Điểm phần trăm mỗi năm."]
   be: ["Phí phòng ngừa hòa vốn", "Mức phí phòng ngừa mà tại đó Facility tốn bằng khoản vay ngân hàng."]
 pill_vnd: "cố định 7 năm"
@@ -97,20 +97,20 @@ opt_intro: "Bốn cách xử lý tỷ giá, trong một bảng. Cách 3 là thi�
 opt:
   o0: "Phòng ngừa thị trường: mỗi dự án tự phòng ngừa"
   o1: "Cách 1: trái phiếu mệnh giá VND (không phần bù)"
-  o2: "Cách 2: doanh thu gắn USD"
+  o2: "Cách 2: giá điện bằng USD (chỉ bên mua là DN chế xuất)"
   o3: "Cách 3: phòng ngừa tập trung + miễn thuế"
   r0: "Kịch bản cơ sở"
-  r1: "REDESIGN nếu không có phòng ngừa"
-  r2: "Mở rộng về sau (giai đoạn 3 của lộ trình)"
+  r1: "Cấu trúc dự phòng: kết luận thành REDESIGN nếu không có phòng ngừa"
+  r2: "Mở rộng về sau (giai đoạn 3), chỉ bên mua là DN chế xuất"
   r3: "Thiết kế chính"
 col_route: "Cách"
 col_cost: "Chi phí quy ra VND"
 col_gap: "Chênh lệch so với vay ngân hàng"
 col_role: "Vai trò"
 opt_why: |
-  **Vì sao chọn cách 3?** Nó giữ cả ba trụ cột và đánh vào đúng nút thắt là giá phòng ngừa.
-  Cách 1 chuyển rủi ro tỷ giá cho nhà đầu tư, và họ đòi bù cho rủi ro đó. Cách 2 rẻ nhất, nhưng dựa vào một điểm pháp lý chưa xác minh và tệp khách hàng hẹp.
-  Mức phòng ngừa {{p%.pooled_hedge_target}} là mục tiêu cần sự hỗ trợ của quỹ phát triển, không phải giá thị trường.
+  **Vì sao chọn cách 3?** Đây là con đường duy nhất vừa rõ pháp lý ngay hôm nay, vừa mở cho mọi khách hàng, vừa có thể rẻ hơn vay ngân hàng. Nó đánh vào đúng nút thắt: phí phòng ngừa chiếm {{r%.hedge_share_of_cost}} chi phí và là phần khó mua nhất.
+  Cách 1 chuyển rủi ro tỷ giá cho nhà đầu tư, và họ đòi bù cho rủi ro đó. Cách 2 rẻ nhất, nhưng pháp luật Việt Nam cấm định giá bằng ngoại tệ, trừ với doanh nghiệp chế xuất (Thông tư 32/2013 Điều 3 và 4.12).
+  Mức phòng ngừa {{p%.pooled_hedge_target}} là mục tiêu, không phải giá thị trường: ngân hàng trong nước ký hoán đổi và quỹ kiểu TCX nhận một phần rủi ro kỳ hạn dài từ các ngân hàng đó.
 
 hedge_intro: "Kéo phí phòng ngừa để xem Facility gặp khoản vay ngân hàng ở đâu."
 hedge_axis: "Phí phòng ngừa (% mỗi năm)"
@@ -124,16 +124,23 @@ tenor_intro: "Nhóm chọn bảy năm; mười năm là phân tích độ nhạy
 tenor:
   t7: "7 năm (đã chọn)"
   t10: "10 năm, giữ nguyên chênh lệch"
-  t10r: "10 năm, +0.25% chênh lệch và biên phòng ngừa"
+  t10r: "10 năm, theo thị trường: +0.15% chênh lệch, +0.13% chi phí vốn VND"
   coupon: "Coupon"
+  hedge: "Phí phòng ngừa"
   vnd: "Chi phí quy ra VND"
   bank: "Vay ngân hàng"
   gap: "Chênh lệch so với vay ngân hàng"
   be_free: "Phí phòng ngừa hòa vốn khi miễn thuế"
   shock_gap: "Chênh lệch nếu lãi ngân hàng tăng 2.5% từ năm 3"
-tenor_why: "Cột giữa trông rẻ hơn chỉ vì mô hình giữ nguyên chi phí vốn VND. Cột bên phải là trường hợp mười năm thực tế, nên kỳ hạn mười đến mười lăm năm được đưa vào giai đoạn 3 của lộ trình."
+tenor_why: "Cột giữa trông rẻ hơn chỉ vì giữ nguyên chi phí vốn VND. Cột bên phải lấy cả hai bước tăng cho mười năm từ đường cong thị trường: chênh lệch doanh nghiệp Mỹ hạng đầu tư (FRED, 25/11/2026) và trái phiếu chính phủ Việt Nam (7 năm 4.34%, 10 năm 4.47%, 06/11/2026). Kỳ hạn mười đến mười lăm năm được đưa vào giai đoạn 3 của lộ trình."
 
 credit_intro: "Mỗi vụ vỡ nợ lỗ USD {loss} sau thu hồi. Bảo lãnh che USD {cap}, nên gánh được {k} vụ vỡ nợ."
+credit_rec_intro: "Tỷ lệ thu hồi là giả định thận trọng. Cùng phép thử với các mốc tham chiếu:"
+col_rec: "Tỷ lệ thu hồi"
+col_bench: "Mốc tham chiếu"
+col_lossper: "Tổn thất mỗi vụ (USD)"
+col_covered: "Số vụ bảo lãnh trả đủ"
+rec_bench: ["Phá sản tại Việt Nam (Doing Business 2020)", "Mô hình, thận trọng", "GEMs, khoản vay năng lượng", "GEMs, Đông Á – Thái Bình Dương", "Moody's, tài trợ dự án"]
 col_k: "Số vụ vỡ nợ"
 col_loss: "Tổng lỗ (USD)"
 col_guar: "Bên bảo lãnh trả"

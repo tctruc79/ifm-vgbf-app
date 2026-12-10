@@ -39,7 +39,7 @@ in:
   bank_rate: ["Lãi suất vay ngân hàng trong nước (%)", "Giả định: khoản vay dự án VND bảy năm, lãi thả nổi."]
   facility_margin: ["Biên của VGB Bank (%)", "Giả định: biên cho vay lại để trả chi phí đội ngũ của VGB Bank."]
   exempt: ["Miễn thuế nhà thầu trên coupon", "Đề xuất chính sách: không thu thuế nhà thầu nước ngoài 5% trên coupon trái phiếu xanh VIFC."]
-  pooled_hedge_target: ["Mục tiêu phòng ngừa tập trung, cách 3 (%)", "Chi phí mục tiêu của gói thầu chung có quỹ kiểu TCX; không phải giá thị trường."]
+  pooled_hedge_target: ["Mục tiêu phòng ngừa tập trung, cách 3 (%)", "Chi phí mục tiêu của gói thầu chung, có quỹ kiểu TCX nhận một phần rủi ro kỳ hạn dài của ngân hàng; không phải giá thị trường."]
 
 kpi:
   vnd: ["Chi phí VGBF quy ra VND", "Chi phí USD toàn bộ cộng phí phòng ngừa: số chủ đầu tư thực trả mỗi năm."]
@@ -63,13 +63,13 @@ ov_solution_title: "💡 Giải pháp: ba trụ cột"
 ov_solution: |
   - **Quy mô**: VGB Bank gom sáu dự án thành một trái phiếu xanh USD {{p.bond_usd}} niêm yết tại VIFC.
   - **Xếp hạng**: một định chế phát triển bảo lãnh {{p%.pcg_coverage}} tổn thất đầu tiên; chênh lệch tín dụng giảm còn {{p%.spread_enhanced}}.
-  - **Đồng tiền**: gói thầu phòng ngừa chung giữa các ngân hàng trong nước, có quỹ kiểu TCX; hợp đồng hoán đổi ở trong nước (Nghị định 329).
+  - **Đồng tiền**: gói thầu phòng ngừa chung giữa các ngân hàng trong nước; ngân hàng thắng thầu chuyển một phần rủi ro kỳ hạn dài sang quỹ kiểu TCX; hợp đồng hoán đổi ở trong nước (Nghị định 329).
 ov_workflow_title: "🔁 Dòng tiền đi như thế nào"
 ov_statement: >-
   <b>Khuyến nghị của nhóm: PILOT, với ba điều kiện.</b> Hôm nay Facility tốn {{r%.vnd_allin}} so với {{r%.bank_allin}} của khoản vay
   ngân hàng. Với phòng ngừa tập trung ở mức {{p%.pooled_hedge_target}} và được miễn thuế, chi phí là {{r%.opt3_vnd}}. Triển khai khi
   VIFC xác nhận bằng văn bản, gói thầu phòng ngừa có hai ngân hàng chào giá bằng hoặc thấp hơn mức hòa vốn, và có bên bảo lãnh cam kết.
-  Không có phòng ngừa: REDESIGN thành trái phiếu mệnh giá VND. Không có bên bảo lãnh: NO-GO.
+  Không có phòng ngừa: REDESIGN, chuyển sang cấu trúc dự phòng là trái phiếu mệnh giá VND. Không có bên bảo lãnh: NO-GO.
 
 sl_open: "📽️ Mở bộ slide"
 

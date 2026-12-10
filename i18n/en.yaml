@@ -38,7 +38,7 @@ in:
   bank_rate: ["Onshore bank loan rate (%)", "Assumption: seven-year floating VND project loan."]
   facility_margin: ["VGB Bank margin (%)", "Assumption: on-lending margin that pays VGB Bank's team."]
   exempt: ["Contractor-tax exemption on coupons", "Policy proposal: no 5% foreign contractor tax on VIFC green bond coupons."]
-  pooled_hedge_target: ["Pooled hedge target, option 3 (%)", "Target cost of the pooled tender with a TCX-type fund; not a market price."]
+  pooled_hedge_target: ["Pooled hedge target, option 3 (%)", "Target cost of the pooled tender, with a TCX-type fund taking part of the banks' long-tenor risk; not a market price."]
 
 kpi:
   vnd: ["VGBF cost in VND terms", "USD all-in cost plus the hedge: what the developer really pays a year."]
@@ -62,13 +62,13 @@ ov_solution_title: "💡 The solution: three pillars"
 ov_solution: |
   - **Scale**: VGB Bank pools six projects into one USD {{p.bond_usd}} green bond listed in the VIFC.
   - **Rating**: a development guarantor covers the first {{p%.pcg_coverage}} of losses; the spread falls to {{p%.spread_enhanced}}.
-  - **Currency**: a pooled hedge tender among onshore banks, with a TCX-type fund; swaps stay onshore (Decree 329).
+  - **Currency**: a pooled hedge tender among onshore banks; the winning bank passes part of the long-tenor risk to a TCX-type fund; swaps stay onshore (Decree 329).
 ov_workflow_title: "🔁 How the money moves"
 ov_statement: >-
   <b>Our recommendation: PILOT, under three conditions.</b> Today the Facility costs {{r%.vnd_allin}} against
   {{r%.bank_allin}} for a bank loan. With the pooled hedge at {{p%.pooled_hedge_target}} and the tax exemption it costs
   {{r%.opt3_vnd}}. GO when the VIFC confirms in writing, the hedge tender brings two banks at or below break-even, and a guarantor
-  commits. No hedge: REDESIGN as a VND-denominated note. No guarantor: NO-GO.
+  commits. No hedge: REDESIGN, switching to the fallback structure, a VND-denominated note. No guarantor: NO-GO.
 
 sl_open: "📽️ Open the slide deck"
 

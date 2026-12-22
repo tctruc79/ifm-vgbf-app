@@ -1,19 +1,29 @@
 # One source for the presentation script: used by PDF 01 (Appendix C), PDF 03 and the slide speaker notes.
-# 17 slides, 15 minutes, five speakers x 3 minutes. Placeholders {{...}} are filled from the model.
+# 18 slides, 15 minutes, five parts of about 3 minutes; the group assigns speakers itself. Placeholders {{...}} are filled from the model.
 - id: cover
-  member: Member 1
+  member: "Part 1"
   time: "0:20"
   title: "Bridging Vietnam's Green Financing Gap"
   en: >-
     Good afternoon, Thầy Vũ and everyone. We are Trực, Thảo, Nghi, Nhung and Hoàng. Our project designs the VIFC Green Bond Facility:
     a credit-enhanced international green bond, issued through the Vietnam International Financial Centre in Ho Chi Minh City, that
-    brings foreign green money to mid-size Vietnamese solar power companies. Each of us will speak for three minutes.
+    brings foreign green money to mid-size Vietnamese solar power companies.
   vi: >-
     Chào thầy và các bạn. Nhóm gồm Trực, Thảo, Nghi, Nhung và Hoàng. Đồ án thiết kế VIFC Green Bond Facility: một trái phiếu xanh quốc tế
     có tăng cường tín dụng, phát hành qua Trung tâm Tài chính Quốc tế tại TP.HCM, đưa vốn xanh nước ngoài về cho doanh nghiệp điện
-    mặt trời quy mô vừa của Việt Nam. Mỗi người nói ba phút.
+    mặt trời quy mô vừa của Việt Nam.
+- id: agenda
+  member: Part 1
+  time: "0:20"
+  title: "How we will walk you through the project."
+  en: >-
+    Here is our plan: the problem and our question, the theory and why the VIFC, the product and its currency design, the numbers, and
+    finally the risks, the roadmap and our recommendation. Then we take your questions.
+  vi: >-
+    Đây là lộ trình của nhóm: vấn đề và câu hỏi nghiên cứu, lý thuyết và vì sao chọn VIFC, sản phẩm và thiết kế tỷ giá, các con số, cuối
+    cùng là rủi ro, lộ trình và khuyến nghị. Sau đó nhóm xin nhận câu hỏi.
 - id: problem
-  member: Member 1
+  member: "Part 1"
   time: "1:00"
   title: "A USD 25 million solar developer has nowhere to go."
   en: >-
@@ -27,7 +37,7 @@
     trái phiếu từ 100 triệu USD trở lên. Công ty này quá nhỏ để phát hành, và thu tiền bằng VND trong khi vốn ngoại bằng USD. Quy mô, xếp
     hạng tín nhiệm và đồng tiền đứng chắn giữa hai bên.
 - id: evidence
-  member: Member 1
+  member: "Part 1"
   time: "1:00"
   title: "The need is huge; the onshore green bond market is tiny."
   en: >-
@@ -41,17 +51,17 @@
     so với 2024. Trái phiếu xanh chỉ khoảng 2% lượng phát hành doanh nghiệp. Ngoại lệ hiếm hoi là trái phiếu 15 năm của Verdant Energy,
     phải có bảo lãnh toàn phần và chỉ các công ty bảo hiểm trong nước mua.
 - id: question
-  member: Member 1
-  time: "0:40"
+  member: "Part 1"
+  time: "0:30"
   title: "Our research question"
   en: >-
     So our question is: how can VIFC-HCMC help Vietnamese solar power companies raise international green capital while managing
-    credit risk, currency risk and financing costs? Thảo will now show which international finance concepts decide the answer.
+    credit risk, currency risk and financing costs? Next: the international finance concepts that decide the answer.
   vi: >-
     Vì vậy câu hỏi của nhóm là: VIFC-HCMC có thể giúp doanh nghiệp điện mặt trời Việt Nam huy động vốn xanh quốc tế như thế nào, trong
-    khi quản lý được rủi ro tín dụng, rủi ro tỷ giá và chi phí vốn? Sau đây Thảo trình bày các khái niệm tài chính quốc tế quyết định câu trả lời.
+    khi quản lý được rủi ro tín dụng, rủi ro tỷ giá và chi phí vốn? Tiếp theo là các khái niệm tài chính quốc tế quyết định câu trả lời.
 - id: theory
-  member: Member 2
+  member: "Part 2"
   time: "1:00"
   title: "Four concepts, four design choices"
   en: >-
@@ -65,7 +75,7 @@
     thất đầu tiên. Bất cân xứng thông tin giải thích nỗi lo tẩy xanh, nên có chứng nhận và đánh giá độc lập. Còn ngang giá lãi suất quyết
     định giá vốn, như slide sau.
 - id: cip
-  member: Member 2
+  member: "Part 2"
   time: "1:00"
   title: "A hedged dollar is a VND loan in disguise."
   en: >-
@@ -79,21 +89,19 @@
     Facility chỉ rẻ hơn vay ngân hàng khi chênh lệch tín dụng và chi phí của nó nhỏ hơn biên của chính ngân hàng, {{r%.bank_margin}}. Một
     phép so sánh đó quyết định toàn bộ kết quả.
 - id: vifc
-  member: Member 2
+  member: "Part 2"
   time: "1:00"
-  title: "What the VIFC allows, and two corrections"
+  title: "What the VIFC allows, and what it does not give"
   en: >-
     Decree 324 allows green bonds to be issued and listed in the VIFC; Decree 329 lets VIFC member banks lend to Vietnamese companies, but
-    forbids them to trade derivatives in VND, so the hedge must stay onshore. We also corrected our own first brief. The 10% tax rate goes
-    to the VIFC bank's income, not to the power plants. And we found no tax exemption on bond interest: foreign investors' coupons bear 5%
-    contractor tax. Asking for that exemption is one of our policy proposals. Nghi will now present the product.
+    forbids them to trade derivatives in VND, so the hedge must stay onshore. On tax, the 10% rate goes to the VIFC bank's income, not to the power plants. And we found no tax exemption on bond interest: foreign investors' coupons bear 5%
+    contractor tax. Asking for that exemption is one of our policy proposals. Next: the product.
   vi: >-
     Nghị định 324 cho phép phát hành và niêm yết trái phiếu xanh tại VIFC; Nghị định 329 cho ngân hàng thành viên VIFC cho doanh nghiệp Việt
-    Nam vay, nhưng cấm giao dịch phái sinh có VND, nên phòng ngừa phải ở trong nước. Nhóm cũng tự sửa bản đề xuất đầu tiên. Thuế suất 10%
-    áp cho thu nhập của ngân hàng tại VIFC, không cho nhà máy điện. Và không có miễn thuế lãi trái phiếu: coupon trả nhà đầu tư nước ngoài
-    chịu thuế nhà thầu 5%. Đề nghị miễn khoản này là một đề xuất chính sách của nhóm. Sau đây Nghi trình bày sản phẩm.
+    Nam vay, nhưng cấm giao dịch phái sinh có VND, nên phòng ngừa phải ở trong nước. Về thuế, thuế suất 10% áp cho thu nhập của ngân hàng tại VIFC, không cho nhà máy điện. Và không có miễn thuế lãi trái phiếu: coupon trả nhà đầu tư nước ngoài
+    chịu thuế nhà thầu 5%. Đề nghị miễn khoản này là một đề xuất chính sách của nhóm. Tiếp theo là sản phẩm.
 - id: product
-  member: Member 3
+  member: "Part 3"
   time: "1:00"
   title: "VGB Bank's Facility: three pillars"
   en: >-
@@ -109,7 +117,7 @@
     {{p%.spread_plain}} xuống {{p%.spread_enhanced}}. Trụ cột ba, đồng tiền: kênh phòng ngừa tập trung, trình bày ở slide sau nữa. Cả sáu
     đều là dự án điện mặt trời, vì lãi đến hạn ngay từ năm một và điện mặt trời áp mái bán được điện sau vài tháng; điện gió và lưu trữ mất hai năm trở lên.
 - id: workflow
-  member: Member 3
+  member: "Part 3"
   time: "1:10"
   title: "How the money moves"
   en: >-
@@ -125,22 +133,21 @@
     Bank để trả coupon. Nếu một dự án vỡ nợ, bên bảo lãnh trả khoản lỗ USD {{r.loss_per_default}}; nhà đầu tư chưa mất gì cho tới vụ vỡ nợ
     thứ {{r.first_investor_loss_k}}.
 - id: options
-  member: Member 3
+  member: "Part 3"
   time: "0:50"
   title: "Four ways to handle the currency; we chose one."
   en: >-
     We compared four routes. Hedging at today's market price costs {{r%.vnd_allin}}. Option one, a VND-denominated bond, moves the risk to
     investors and costs at least {{r%.opt1_min_vnd}}. Option two, projects with dollar revenue, is cheapest at {{r%.opt2_vnd}}, but the law
     allows dollar pricing only with export-processing buyers. Option three, the pooled hedging channel, keeps all three pillars and goes after
-    the real bottleneck, the hedge price. It is our main design; the others become our base case, fallback and later extension. Hoàng will
-    now show the numbers.
+    the real bottleneck, the hedge price. It is our main design; the others become our base case, fallback and later extension. Next: the numbers.
   vi: >-
     Nhóm so sánh bốn cách. Phòng ngừa theo giá thị trường hôm nay tốn {{r%.vnd_allin}}. Cách một, trái phiếu mệnh giá VND, chuyển rủi ro cho
     nhà đầu tư và tốn ít nhất {{r%.opt1_min_vnd}}. Cách hai, dự án có doanh thu USD, rẻ nhất với {{r%.opt2_vnd}}, nhưng luật chỉ cho
     định giá bằng USD với bên mua là doanh nghiệp chế xuất. Cách ba, kênh phòng ngừa tập trung, giữ cả ba trụ cột và đánh vào đúng nút thắt là giá
-    phòng ngừa. Đó là thiết kế chính; các cách còn lại thành kịch bản cơ sở, phương án dự phòng và hướng mở rộng. Sau đây Hoàng trình bày số liệu.
+    phòng ngừa. Đó là thiết kế chính; các cách còn lại thành kịch bản cơ sở, phương án dự phòng và hướng mở rộng. Tiếp theo là các con số.
 - id: stack
-  member: Member 4
+  member: "Part 4"
   time: "1:00"
   title: "Today, the Facility is not cheaper."
   en: >-
@@ -154,7 +161,7 @@
     {{r%.bank_allin}} của khoản vay ngân hàng thả nổi: đắt hơn {{pp.gap}}, khoảng {{r.base_gap_vnd_year}} VND mỗi năm cho một dự án. Nhóm
     nói thẳng điều này, vì phải so sánh trong cùng một đồng tiền.
 - id: scenarios
-  member: Member 4
+  member: "Part 4"
   time: "1:00"
   title: "The guarantee pays; the hedge decides."
   en: >-
@@ -170,7 +177,7 @@
     nếu được miễn thuế nhà thầu. Với kênh tập trung đạt {{p%.pooled_hedge_target}} và miễn thuế, chi phí còn {{r%.opt3_vnd}}: chênh
     {{pp.opt3_gap}} so với ngân hàng.
 - id: value
-  member: Member 4
+  member: "Part 4"
   time: "1:00"
   title: "What fixed, seven-year money is worth"
   en: >-
@@ -178,15 +185,14 @@
     about 250 basis points in 18 months. If bank rates rise 2.5% from year three, the bank loan averages {{r%.bank_avg_shocked}} and the
     Facility is {{pp.shock_saving}} cheaper. Why seven years and not ten? A market-based ten-year case costs {{r%.tenor10_real_vnd}}, and its
     hedge is harder to find, so ten years is our later phase. VGB Bank itself earns USD {{r.fac_after_vifc}} a year after tax: thin, but
-    positive. Member 5 will now cover the risks.
+    positive. Next: the risks.
   vi: >-
     Ngay cả khi phòng ngừa chưa rẻ hơn, Facility bán thứ ngân hàng không có: lãi suất cố định bảy năm. Coupon doanh nghiệp đã tăng khoảng 250
     điểm cơ bản trong 18 tháng. Nếu lãi ngân hàng tăng 2.5% từ năm thứ ba, khoản vay ngân hàng bình quân {{r%.bank_avg_shocked}} và Facility
     rẻ hơn {{pp.shock_saving}}. Vì sao bảy năm mà không mười? Trường hợp mười năm theo số liệu thị trường tốn {{r%.tenor10_real_vnd}}, và phòng ngừa mười
-    năm khó mua hơn, nên mười năm là giai đoạn sau. Bản thân VGB Bank lãi USD {{r.fac_after_vifc}}/năm sau thuế: mỏng nhưng dương. Sau đây
-    thành viên 5 trình bày rủi ro.
+    năm khó mua hơn, nên mười năm là giai đoạn sau. Bản thân VGB Bank lãi USD {{r.fac_after_vifc}}/năm sau thuế: mỏng nhưng dương. Tiếp theo là phần rủi ro.
 - id: risks
-  member: Member 5
+  member: "Part 5"
   time: "0:50"
   title: "The main residual risk is the hedge."
   en: >-
@@ -199,7 +205,7 @@
     giá của phòng ngừa VND bảy năm: năm 2025 các quỹ phòng ngừa phát triển chỉ làm được 11 triệu USD VND. Vì thế thiết kế của nhóm xử lý
     phòng ngừa trước tiên.
 - id: roadmap
-  member: Member 5
+  member: "Part 5"
   time: "0:40"
   title: "Roadmap and KPIs"
   en: >-
@@ -211,7 +217,7 @@
     phát hành thí điểm USD {{p.bond_usd}}. Giai đoạn ba, từ 2028: phát hành lặp lại, kỳ hạn mười đến mười lăm năm, và bán điện giá USD cho doanh
     nghiệp chế xuất khi luật sư xác nhận điện thuộc ngoại lệ. Nhóm theo dõi chênh lệch chi phí, giá phòng ngừa đạt được, tỷ trọng nhà đầu tư nước ngoài và số vụ vỡ nợ.
 - id: recommendation
-  member: Member 5
+  member: "Part 5"
   time: "1:00"
   title: "Our recommendation: PILOT, under three conditions"
   en: >-
@@ -225,8 +231,8 @@
     nếu được miễn thuế; và một định chế phát triển cam kết bảo lãnh 30%. Đạt cả ba: triển khai. Không có phòng ngừa: thiết kế lại thành
     trái phiếu mệnh giá VND. Không có bên bảo lãnh: dừng, vì chênh lệch chi phí sẽ là {{pp.plain_gap}}.
 - id: close
-  member: Member 5
-  time: "0:30"
+  member: "Part 5"
+  time: "0:20"
   title: "Thank you"
   en: >-
     To close: the money exists abroad and the projects exist at home. The VIFC can provide the bridge of size and rating; the currency

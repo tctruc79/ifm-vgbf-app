@@ -9,7 +9,7 @@ deal:
   bond_usd:
     value: 150000000
     type: assumption
-    basis: "Institutional size above the USD 100m threshold in the group's brief; ADB (2018) shows fixed green-bond costs rise sharply below USD 100m."
+    basis: "Institutional size, above USD 100m: ADB (2018) shows fixed green-bond costs rise sharply below USD 100m."
   n_projects:
     value: 6
     type: assumption

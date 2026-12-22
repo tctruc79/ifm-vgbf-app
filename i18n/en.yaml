@@ -110,7 +110,7 @@ col_gap: "Gap vs bank loan"
 col_role: "Role"
 opt_why: |
   **Why option 3?** It keeps all three pillars and attacks the real bottleneck, the hedge price.
-  Option 1 moves the currency risk to investors, who charge for it. Option 2 is cheapest, but rests on an unverified legal point and a narrow client base.
+  Option 1 moves the currency risk to investors, who charge for it. Option 2 is cheapest, but Vietnamese law bans pricing power in USD except with export-processing buyers (Ordinance on Foreign Exchange Art. 22; Circular 32/2013 Art. 3, 4.12), so few clients qualify.
   The {{p%.pooled_hedge_target}} hedge is a target that needs a development fund's support, not a market price.
 
 hedge_intro: "Move the hedge cost and see where the Facility meets the bank loan."
@@ -125,14 +125,14 @@ tenor_intro: "Seven years is our choice; ten years is a sensitivity."
 tenor:
   t7: "7 years (chosen)"
   t10: "10 years, same spread"
-  t10r: "10 years, +0.25% spread and hedge margin"
+  t10r: "10 years, +0.15% spread, +0.13% VND funding cost"
   coupon: "Coupon"
   vnd: "Cost in VND terms"
   bank: "Bank loan"
   gap: "Gap vs bank loan"
   be_free: "Break-even hedge with tax exemption"
   shock_gap: "Gap if bank rates rise 2.5% from year 3"
-tenor_why: "The middle column looks cheaper only because the model keeps the VND funding cost fixed. The right-hand column is the realistic ten-year case, so ten to fifteen years go in stage 3 of the roadmap."
+tenor_why: "The middle column looks cheaper only because the model keeps the VND funding cost fixed. The right-hand column takes both add-ons from market curves (US investment-grade spreads, FRED; Vietnam government bonds, 7y 4.34% to 10y 4.47%), so it is the credible ten-year case. Onshore swaps are advertised only up to 5 years (VietinBank), so ten to fifteen years go in stage 3 of the roadmap."
 
 credit_intro: "Each default loses USD {loss} after recovery. The guarantee covers USD {cap}, so it absorbs {k} defaults."
 col_k: "Defaults"

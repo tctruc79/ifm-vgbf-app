@@ -111,7 +111,7 @@ col_gap: "Chênh lệch so với vay ngân hàng"
 col_role: "Vai trò"
 opt_why: |
   **Vì sao chọn cách 3?** Nó giữ cả ba trụ cột và đánh vào đúng nút thắt là giá phòng ngừa.
-  Cách 1 chuyển rủi ro tỷ giá cho nhà đầu tư, và họ đòi bù cho rủi ro đó. Cách 2 rẻ nhất, nhưng dựa vào một điểm pháp lý chưa xác minh và tệp khách hàng hẹp.
+  Cách 1 chuyển rủi ro tỷ giá cho nhà đầu tư, và họ đòi bù cho rủi ro đó. Cách 2 rẻ nhất, nhưng luật Việt Nam cấm định giá điện bằng USD, trừ khi bên mua là doanh nghiệp chế xuất (Pháp lệnh Ngoại hối Điều 22; Thông tư 32/2013 Điều 3, 4.12), nên rất ít khách hàng đủ điều kiện.
   Mức phòng ngừa {{p%.pooled_hedge_target}} là mục tiêu cần sự hỗ trợ của quỹ phát triển, không phải giá thị trường.
 
 hedge_intro: "Kéo phí phòng ngừa để xem Facility gặp khoản vay ngân hàng ở đâu."
@@ -126,14 +126,14 @@ tenor_intro: "Nhóm chọn bảy năm; mười năm là phân tích độ nhạy
 tenor:
   t7: "7 năm (đã chọn)"
   t10: "10 năm, giữ nguyên chênh lệch"
-  t10r: "10 năm, +0.25% chênh lệch và biên phòng ngừa"
+  t10r: "10 năm, +0.15% chênh lệch, +0.13% chi phí vốn VND"
   coupon: "Coupon"
   vnd: "Chi phí quy ra VND"
   bank: "Vay ngân hàng"
   gap: "Chênh lệch so với vay ngân hàng"
   be_free: "Phí phòng ngừa hòa vốn khi miễn thuế"
   shock_gap: "Chênh lệch nếu lãi ngân hàng tăng 2.5% từ năm 3"
-tenor_why: "Cột giữa trông rẻ hơn chỉ vì mô hình giữ nguyên chi phí vốn VND. Cột bên phải là trường hợp mười năm thực tế, nên kỳ hạn mười đến mười lăm năm được đưa vào giai đoạn 3 của lộ trình."
+tenor_why: "Cột giữa trông rẻ hơn chỉ vì mô hình giữ nguyên chi phí vốn VND. Cột bên phải lấy cả hai phần cộng thêm từ đường cong thị trường (chênh lệch trái phiếu doanh nghiệp Mỹ hạng đầu tư, FRED; trái phiếu Chính phủ Việt Nam, 7 năm 4.34% lên 10 năm 4.47%), nên là trường hợp mười năm đáng tin. Hoán đổi trong nước chỉ được chào tới 5 năm (VietinBank), nên kỳ hạn mười đến mười lăm năm được đưa vào giai đoạn 3 của lộ trình."
 
 credit_intro: "Mỗi vụ vỡ nợ lỗ USD {loss} sau thu hồi. Bảo lãnh che USD {cap}, nên gánh được {k} vụ vỡ nợ."
 col_k: "Số vụ vỡ nợ"

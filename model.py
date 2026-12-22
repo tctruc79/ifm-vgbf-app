@@ -234,20 +234,23 @@ def compute(p: dict) -> dict:
     r["opt3_fd_gap_free"] = r["opt3_hedge_rows"][2]["gap_free"]
 
     # ---- tenor sensitivity: 7 years (base) vs 10 years ----
-    def tenor_case(T2, ust, sp_add, hm_add):
+    def tenor_case(T2, ust, sp_add, vnd_add):
         q = dict(p); q["tenor_years"] = T2; q["ust7"] = ust
-        b = stack(q, spread_add=sp_add, hedge_margin=p["hedge_margin"] + hm_add)
-        f = stack(q, grossup=False, spread_add=sp_add, hedge_margin=p["hedge_margin"] + hm_add)
+        q["vnd_funding_cost"] = p["vnd_funding_cost"] + vnd_add       # VND term premium for longer money
+        b = stack(q, spread_add=sp_add)
+        f = stack(q, grossup=False, spread_add=sp_add)
         shocked = b["bank_allin"] + r["rate_shock"] * (T2 - 2) / T2
         return {"T": T2, "ust": ust, "coupon": b["coupon"], "vnd": b["vnd_allin"], "bank": b["bank_allin"],
                 "gap": b["gap"], "hedge": b["hedge"], "be_free": f["breakeven_hedge"],
                 "cut_free": b["hedge"] - f["breakeven_hedge"], "shock_gap": b["vnd_allin"] - shocked}
     r["tenor_rows"] = [tenor_case(T, p["ust7"], Fr(0), Fr(0)),
                        tenor_case(Fr(10), p["ust10"], Fr(0), Fr(0)),
-                       tenor_case(Fr(10), p["ust10"], p["long_spread_add"], p["long_hedge_add"])]
+                       tenor_case(Fr(10), p["ust10"], p["long_spread_add"], p["long_vnd_add"])]
     r["tenor10_real_vnd"] = r["tenor_rows"][2]["vnd"]
     r["tenor10_real_gap"] = r["tenor_rows"][2]["gap"]
     r["tenor10_real_be_free"] = r["tenor_rows"][2]["be_free"]
+    r["project_a_interest_usd"] = r["sc"]["base"]["usd_allin"] * r["loan_usd"]   # first interest payment, end of year 1
+    r["hedge_share_of_cost"] = r["sc"]["base"]["hedge"] / r["sc"]["base"]["vnd_allin"]
     return r
 
 

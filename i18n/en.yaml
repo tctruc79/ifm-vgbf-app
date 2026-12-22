@@ -76,7 +76,7 @@ ov_statement: >-
 sl_open: "📽️ Open the slide deck"
 sl_deck_title: "The whole deck"
 sl_download: "⬇️ Download the slides (HTML)"
-sl_deck_caption: "All 34 slides as in the presentation, with their animations. Use the buttons, or click a slide and use the arrow keys; Notes shows what is said on each slide (English, then Vietnamese). The download opens in any browser, no account needed."
+sl_deck_caption: "All 35 slides as in the presentation, with their animations. Use the buttons, or click a slide and use the arrow keys; Notes shows what is said on each slide (English, then Vietnamese). The download opens in any browser, no account needed."
 
 stack_intro: "The yearly cost of the Facility, layer by layer, as a share of the amount borrowed. The sliders and switches on the left change it."
 stack:

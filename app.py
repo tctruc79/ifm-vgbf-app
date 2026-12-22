@@ -226,7 +226,7 @@ with tab_ov:
         st.markdown(fill_placeholders(T("ov_solution")))
     st.subheader(T("ov_workflow_title"))
     st.caption(T("ov_workflow_caption"))
-    # slide 10's animated diagram (written by _build/make_slides.py): the steps 0-8 light up one by one
+    # slide 13's animated diagram (the workflow slide) (written by _build/make_slides.py): the steps 0-8 light up one by one
     st.iframe((HERE / "assets" / f"flow_{st.session_state.lang}.html").read_text(encoding="utf-8"), height=600)
     st.markdown(f"<div class='statement'>{fill_placeholders(T('ov_statement'))}</div>", unsafe_allow_html=True)
 

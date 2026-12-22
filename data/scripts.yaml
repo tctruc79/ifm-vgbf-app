@@ -44,12 +44,14 @@
     The World Bank puts Vietnam's climate investment need at USD 368 billion to 2040, USD 184 billion of it private. Yet in 2025 the whole
     country issued only VND {{p.green_vnd_2025_bn}} billion of VND green and sustainable bonds, in five deals: a change of
     {{r%.green_change_2025}} on 2024. Green bonds are about 2% of corporate issuance. The rare exception, Verdant Energy's 15-year bond,
-    needed a full guarantee and was bought only by local insurers.
+    needed a full guarantee and was bought only by local insurers. Our pilot alone, about VND {{r.bond_vnd_bn}} billion, would be
+    {{r.bond_vs_green2025}} times the whole 2025 onshore green volume.
   vi: >-
     Ngân hàng Thế giới ước tính Việt Nam cần 368 tỷ USD đầu tư khí hậu đến 2040, trong đó 184 tỷ USD từ tư nhân. Vậy mà năm 2025 cả nước
     chỉ phát hành {{p.green_vnd_2025_bn}} tỷ đồng trái phiếu xanh và bền vững bằng VND, trong năm đợt: thay đổi {{r%.green_change_2025}}
     so với 2024. Trái phiếu xanh chỉ khoảng 2% lượng phát hành doanh nghiệp. Ngoại lệ hiếm hoi là trái phiếu 15 năm của Verdant Energy,
-    phải có bảo lãnh toàn phần và chỉ các công ty bảo hiểm trong nước mua.
+    phải có bảo lãnh toàn phần và chỉ các công ty bảo hiểm trong nước mua. Riêng đợt thí điểm của nhóm, khoảng {{r.bond_vnd_bn}} tỷ đồng,
+    đã bằng {{r.bond_vs_green2025}} lần toàn bộ lượng trái phiếu xanh trong nước năm 2025.
 - id: question
   member: "Part 1"
   time: "0:30"
@@ -121,17 +123,23 @@
   time: "1:10"
   title: "How the money moves"
   en: >-
-    Step zero: VGB Bank tenders the six projects' hedge need as one block among onshore banks. Then investors pay in USD {{p.bond_usd}};
-    the guarantor signs; VGB Bank lends to the projects, each registered as a foreign loan; each project swaps its USD into VND
-    {{r.loan_vnd}} with the winning bank and pays fixed VND for seven years. Power buyers pay VND; the swap bank pays the dollars back to
-    VGB Bank, which pays the coupon. If one project defaults, the guarantor pays the loss of USD {{r.loss_per_default}}; investors lose
-    nothing until the {{r.first_investor_loss_k}}th default.
+    Follow the numbers. Step zero, before the issue: VGB Bank tenders the six projects' hedge need as one block among onshore banks.
+    Step one: investors pay USD {{p.bond_usd}} to VGB Bank. Step two: the guarantor signs for the first {{p%.pcg_coverage}} of losses.
+    Step three: VGB Bank lends USD {{r.loan_usd}} to each of the six projects, each registered as a foreign loan. Step four: each project
+    swaps its dollars into VND {{r.loan_vnd}} with the winning onshore bank. Step five: factories or EVN pay for power in VND. Step six:
+    the project pays fixed VND to the swap bank, and the swap bank pays the dollar debt service to VGB Bank. Step seven: VGB Bank pays the
+    coupon, USD {{r.coupon_usd_year}} a year. Step eight: an independent reviewer checks the yearly green report. Dollars cross the line;
+    dong stay onshore. If one project defaults, the guarantor pays the loss of USD {{r.loss_per_default}}; investors lose nothing until the
+    {{r.first_investor_loss_k}}th default.
   vi: >-
-    Bước không: VGB Bank gom nhu cầu phòng ngừa của sáu dự án thành một gói mời thầu các ngân hàng trong nước. Sau đó nhà đầu tư nộp USD
-    {{p.bond_usd}}; bên bảo lãnh ký cam kết; VGB Bank cho các dự án vay, mỗi khoản đăng ký là khoản vay nước ngoài; mỗi dự án hoán đổi USD
-    lấy {{r.loan_vnd}} VND với ngân hàng thắng thầu và trả VND cố định bảy năm. Bên mua điện trả VND; ngân hàng hoán đổi trả USD về VGB
-    Bank để trả coupon. Nếu một dự án vỡ nợ, bên bảo lãnh trả khoản lỗ USD {{r.loss_per_default}}; nhà đầu tư chưa mất gì cho tới vụ vỡ nợ
-    thứ {{r.first_investor_loss_k}}.
+    Theo các con số trên sơ đồ. Bước không, trước khi phát hành: VGB Bank gom nhu cầu phòng ngừa của sáu dự án thành một gói mời thầu các
+    ngân hàng trong nước. Bước một: nhà đầu tư nộp USD {{p.bond_usd}} cho VGB Bank. Bước hai: bên bảo lãnh ký cam kết gánh
+    {{p%.pcg_coverage}} tổn thất đầu tiên. Bước ba: VGB Bank cho mỗi dự án trong sáu dự án vay USD {{r.loan_usd}}, mỗi khoản đăng ký là
+    khoản vay nước ngoài. Bước bốn: mỗi dự án hoán đổi số USD đó lấy {{r.loan_vnd}} VND với ngân hàng trong nước thắng thầu. Bước năm: các
+    nhà máy hoặc EVN trả tiền điện bằng VND. Bước sáu: dự án trả VND cố định cho ngân hàng hoán đổi, và ngân hàng hoán đổi trả tiền nợ bằng
+    USD cho VGB Bank. Bước bảy: VGB Bank trả coupon, USD {{r.coupon_usd_year}} mỗi năm. Bước tám: một bên độc lập kiểm tra báo cáo xanh
+    hằng năm. Đồng đô la đi qua ranh giới; đồng Việt Nam ở lại trong nước. Nếu một dự án vỡ nợ, bên bảo lãnh trả khoản lỗ USD
+    {{r.loss_per_default}}; nhà đầu tư chưa mất gì cho tới vụ vỡ nợ thứ {{r.first_investor_loss_k}}.
 - id: options
   member: "Part 3"
   time: "0:50"
@@ -198,11 +206,11 @@
   en: >-
     Credit risk is covered: the guarantee absorbs {{r.defaults_absorbed}} defaults. Greenwashing is covered by certification and yearly
     external review. Legal risk is managed by keeping derivatives onshore. What no contract can remove is the availability and price of a
-    seven-year VND hedge: development hedge funds hedged only USD 11 million of VND in 2025. That is why our design attacks the hedge first.
+    seven-year VND hedge: TCX, the development hedge fund, hedged only USD 11 million of VND in 2025. That is why our design attacks the hedge first.
   vi: >-
     Rủi ro tín dụng được che chắn: bảo lãnh gánh được {{r.defaults_absorbed}} vụ vỡ nợ. Tẩy xanh được che chắn bằng chứng nhận và đánh giá
     độc lập hằng năm. Rủi ro pháp lý được quản lý bằng cách giữ phái sinh ở trong nước. Điều không hợp đồng nào xóa được là khả năng mua và
-    giá của phòng ngừa VND bảy năm: năm 2025 các quỹ phòng ngừa phát triển chỉ làm được 11 triệu USD VND. Vì thế thiết kế của nhóm xử lý
+    giá của phòng ngừa VND bảy năm: năm 2025 TCX, quỹ phòng ngừa phát triển, chỉ phòng ngừa được 11 triệu USD cho VND. Vì thế thiết kế của nhóm xử lý
     phòng ngừa trước tiên.
 - id: roadmap
   member: "Part 5"

@@ -78,12 +78,12 @@ st.markdown(f"""
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
 html, body, [class*="css"], .stMarkdown, .stDataFrame {{ font-family: 'Montserrat', sans-serif; }}
 .block-container {{ padding-top: 1.6rem; max-width: 1280px; }}
-.hero {{ background: radial-gradient(circle at 80% 30%, #dceac8 0%, #eef6e8 65%); border: 1px solid #d6e2c8;
-        border-radius: 16px; padding: 26px 32px; display: flex; gap: 24px; align-items: center; }}
-.hero .txt {{ flex: 1; }}
+.st-key-hero {{ background: radial-gradient(circle at 80% 45%, #dceac8 0%, #eef6e8 65%); border: 1px solid #d6e2c8;
+        border-radius: 16px; padding: 18px 32px; }}
+.st-key-hero iframe {{ background: transparent; }}
 .eyebrow {{ color: {MOSS}; font-weight: 700; letter-spacing: 3px; font-size: 0.78rem; text-transform: uppercase; }}
-.hero h2 {{ color: {INK}; margin: 6px 0 8px; font-size: 1.5rem; line-height: 1.25; }}
-.hero p {{ color: #4b5d53; margin: 0 0 6px; }}
+.st-key-hero h2 {{ color: {INK}; margin: 6px 0 8px; font-size: 1.5rem; line-height: 1.25; }}
+.st-key-hero p {{ color: #4b5d53; margin: 0 0 6px; }}
 .rule {{ width: 64px; height: 4px; background: {LEAF}; border-radius: 2px; margin: 10px 0; }}
 .meta {{ color: #4b5d53; font-size: 0.85rem; }}
 .crumb {{ color: {MOSS}; font-size: 0.85rem; margin: 2px 0 12px; }}
@@ -114,16 +114,18 @@ with top_r:
         st.session_state.lang = "vi" if st.session_state.lang == "en" else "en"
         st.rerun()
 
-hero_svg = (HERE / "assets" / "hero.svg").read_text(encoding="utf-8")
-st.markdown(f"""
-<div class="hero"><div class="txt">
+# header: the words on the left, the cover slide's animated scene on the right (written by _build/make_slides.py)
+with st.container(key="hero"):
+    h_txt, h_pic = st.columns([3, 2], vertical_alignment="center")
+    h_txt.markdown(f"""<div class="txt">
 <div class="eyebrow">{T('eyebrow')}</div>
 <h2>{T('hero_title')}</h2>
 <p>{T('hero_desc')}</p>
 <div class="rule"></div>
 <div class="meta">{T('group')}<br>{T('date_line')}</div>
-</div><div>{hero_svg}</div></div>
-""", unsafe_allow_html=True)
+</div>""", unsafe_allow_html=True)
+    with h_pic:
+        st.iframe((HERE / "assets" / "cover_scene.html").read_text(encoding="utf-8"), height=400)
 
 with st.expander(T("map_title")):
     st.markdown(T("map_body"))
@@ -222,17 +224,25 @@ with tab_ov:
     with b:
         st.subheader(T("ov_solution_title"))
         st.markdown(fill_placeholders(T("ov_solution")))
-    wf = "workflow_vi.svg" if st.session_state.lang == "vi" else "workflow.svg"
     st.subheader(T("ov_workflow_title"))
-    st.image(str(HERE / "assets" / wf), width="stretch")
+    st.caption(T("ov_workflow_caption"))
+    # slide 10's animated diagram (written by _build/make_slides.py): the steps 0-8 light up one by one
+    st.iframe((HERE / "assets" / f"flow_{st.session_state.lang}.html").read_text(encoding="utf-8"), height=600)
     st.markdown(f"<div class='statement'>{fill_placeholders(T('ov_statement'))}</div>", unsafe_allow_html=True)
 
 # ------------------------------------------------------------------ slides
 with tab_sl:
     st.markdown(f"<div class='crumb'>{T('crumb_slides')}</div>", unsafe_allow_html=True)
     links = load_yaml("assets/links.yaml") or {}
+    deck_html = (HERE / "assets" / "deck.html").read_text(encoding="utf-8")   # the whole deck, written by _build/export_deck.py
+    head, b1, b2 = st.columns([3, 1, 1], vertical_alignment="center")
+    head.subheader(T("sl_deck_title"))
+    b1.download_button(T("sl_download"), deck_html, file_name="VGBF_IFM_Slides.html", mime="text/html", width="stretch")
     if links.get("deck_url"):
-        st.link_button(T("sl_open"), links["deck_url"])
+        b2.link_button(T("sl_open"), links["deck_url"], width="stretch")
+    st.caption(T("sl_deck_caption"))
+    st.iframe(deck_html, height=760)
+    st.subheader(T("sl_scripts_title"))
     scripts = load_yaml("data/scripts.yaml") or []
     for i, it in enumerate(scripts, start=1):
         with st.expander(f"{i} · {it['member']} · {it['time']} · {fill_placeholders(it['title'])}"):

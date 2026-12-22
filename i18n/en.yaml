@@ -66,6 +66,7 @@ ov_solution: |
 
   **Scope: solar power projects only.** Interest is due from year 1, so each project must sell power within its first year: a C&I rooftop portfolio is built in months, while onshore wind takes about 2.5 years and battery storage about two years. A ground-mounted solar farm joins only if it operates within year 1.
 ov_workflow_title: "🔁 How the money moves"
+ov_workflow_caption: "The diagram of slide 10: steps 0 to 8 light up one by one, then the money keeps flowing. USD stays in the VIFC zone, VND stays onshore. Amounts are the base case; the sliders do not change this picture."
 ov_statement: >-
   <b>Our recommendation: PILOT, under three conditions.</b> Today the Facility costs {{r%.vnd_allin}} against
   {{r%.bank_allin}} for a bank loan. With the pooled hedge at {{p%.pooled_hedge_target}} and the tax exemption it costs
@@ -73,6 +74,10 @@ ov_statement: >-
   commits. No hedge: REDESIGN as a VND-denominated note. No guarantor: NO-GO.
 
 sl_open: "📽️ Open the slide deck"
+sl_deck_title: "The whole deck"
+sl_download: "⬇️ Download the slides (HTML)"
+sl_deck_caption: "All 29 slides as in the presentation, with their animations. Use the buttons, or click a slide and use the arrow keys; Notes shows what is said on each slide (English, then Vietnamese). The download opens in any browser, no account needed."
+sl_scripts_title: "Script of each slide"
 
 stack_intro: "The yearly cost of the Facility, layer by layer, as a share of the amount borrowed. The sliders and switches on the left change it."
 stack:

@@ -15,7 +15,7 @@
 - id: agenda
   member: Part 1
   time: "0:20"
-  title: "How we will walk you through the project."
+  title: "Five parts, from the problem to a recommendation."
   en: >-
     Here is our plan: the problem and our question, the theory and why the VIFC, the product and its currency design, the numbers, and
     finally the risks, the roadmap and our recommendation. Then we take your questions.
@@ -25,7 +25,7 @@
 - id: problem
   member: "Part 1"
   time: "1:00"
-  title: "A USD 25 million solar developer has nowhere to go."
+  title: "A USD 25 million project: too small, unrated, paid in VND."
   en: >-
     Picture a company building USD {{r.loan_usd}} of rooftop solar for factories in Bình Dương. Its plants will run for 20 to 25 years.
     Its bank offers a floating-rate loan, usually shorter than the life of the assets, funded by short-term deposits. International green

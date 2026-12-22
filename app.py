@@ -24,20 +24,38 @@ st.set_page_config(page_title="VIFC Green Bond Facility · IFM", page_icon="🌿
 
 
 # ------------------------------------------------------------------ data
+# The caches are keyed on each file's modification time: when Streamlit Cloud pulls a new commit, the changed
+# files get a new mtime, so the app shows the new text at once instead of waiting for a reboot.
+def _mt(p: Path) -> int:
+    return p.stat().st_mtime_ns if p.exists() else 0
+
+
 @st.cache_data
-def load_text(lang: str) -> dict:
+def _load_text(lang: str, mt: int) -> dict:
     return yaml.safe_load((HERE / "i18n" / f"{lang}.yaml").read_text(encoding="utf-8"))
 
 
+def load_text(lang: str) -> dict:
+    return _load_text(lang, _mt(HERE / "i18n" / f"{lang}.yaml"))
+
+
 @st.cache_data
-def base_params() -> dict:
+def _base_params(mt: int) -> dict:
     return flat_params(load_assumptions())
 
 
+def base_params() -> dict:
+    return _base_params(_mt(HERE / "assumptions.yaml") + _mt(HERE / "model.py"))
+
+
 @st.cache_data
-def load_yaml(rel: str):
+def _load_yaml(rel: str, mt: int):
     p = HERE / rel
     return yaml.safe_load(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+def load_yaml(rel: str):
+    return _load_yaml(rel, _mt(HERE / rel))
 
 
 for k, v in (("lang", "en"), ("reset_n", 0)):

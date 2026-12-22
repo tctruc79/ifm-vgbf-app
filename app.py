@@ -242,11 +242,6 @@ with tab_sl:
         b2.link_button(T("sl_open"), links["deck_url"], width="stretch")
     st.caption(T("sl_deck_caption"))
     st.iframe(deck_html, height=760)
-    st.subheader(T("sl_scripts_title"))
-    scripts = load_yaml("data/scripts.yaml") or []
-    for i, it in enumerate(scripts, start=1):
-        with st.expander(f"{i} · {it['member']} · {it['time']} · {fill_placeholders(it['title'])}"):
-            st.markdown(fill_placeholders(it["vi" if st.session_state.lang == "vi" else "en"]))
 
 # ------------------------------------------------------------------ application
 with tab_app:

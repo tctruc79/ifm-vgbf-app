@@ -10,7 +10,7 @@ date_line: "Presentation: Sunday 27/12/2026 · market data as of 25/11/2026"
 map_title: "🗺️ Map of the app"
 map_body: |
   - **🏠 Overview**: the problem, the product, the workflow and our recommendation, on one page.
-  - **📽️ Presentation**: link to the slide deck and the speaker script for each slide.
+  - **📽️ Presentation**: the whole slide deck with its animations; Notes shows what is said on each slide.
   - **💻 Application**: an interactive calculator. Move the sliders on the left and every table and chart updates.
   - **📦 Materials**: the three guides, the Excel model, the term sheet and the explainer.
 tabs: ["🏠 Overview", "📽️ Presentation", "💻 Application", "📦 Materials"]
@@ -77,7 +77,6 @@ sl_open: "📽️ Open the slide deck"
 sl_deck_title: "The whole deck"
 sl_download: "⬇️ Download the slides (HTML)"
 sl_deck_caption: "All 29 slides as in the presentation, with their animations. Use the buttons, or click a slide and use the arrow keys; Notes shows what is said on each slide (English, then Vietnamese). The download opens in any browser, no account needed."
-sl_scripts_title: "Script of each slide"
 
 stack_intro: "The yearly cost of the Facility, layer by layer, as a share of the amount borrowed. The sliders and switches on the left change it."
 stack:

@@ -11,7 +11,7 @@ date_line: "Thuyết trình: Chủ nhật 27/12/2026 · số liệu thị trư�
 map_title: "🗺️ Bản đồ app"
 map_body: |
   - **🏠 Tổng quan**: vấn đề, sản phẩm, quy trình và khuyến nghị của nhóm, trên một trang.
-  - **📽️ Thuyết trình**: liên kết tới bộ slide và kịch bản nói cho từng slide.
+  - **📽️ Thuyết trình**: toàn bộ slide kèm hình động; nút Notes hiện lời nói của từng slide.
   - **💻 Ứng dụng**: máy tính tương tác. Kéo các thanh trượt bên trái thì mọi bảng và biểu đồ cập nhật.
   - **📦 Tài liệu**: ba tài liệu hướng dẫn, mô hình Excel, term sheet và bản giải thích.
 tabs: ["🏠 Tổng quan", "📽️ Thuyết trình", "💻 Ứng dụng", "📦 Tài liệu"]
@@ -78,7 +78,6 @@ sl_open: "📽️ Mở bộ slide"
 sl_deck_title: "Toàn bộ slide"
 sl_download: "⬇️ Tải bộ slide (HTML)"
 sl_deck_caption: "Đủ 29 slide như lúc thuyết trình, kèm hình động. Bấm nút, hoặc bấm vào slide rồi dùng phím mũi tên; Notes hiện lời nói của từng slide (tiếng Anh, rồi tiếng Việt). File tải về mở bằng trình duyệt nào cũng được, không cần tài khoản."
-sl_scripts_title: "Lời nói của từng slide"
 
 stack_intro: "Chi phí mỗi năm của Facility, từng lớp một, tính theo tỷ lệ trên số tiền vay. Các thanh trượt và công tắc bên trái làm thay đổi nó."
 stack:

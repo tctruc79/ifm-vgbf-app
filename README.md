@@ -29,7 +29,6 @@ streamlit run app.py
 | `model.py` | Exact calculation engine (fractions; no silent rounding) |
 | `assumptions.yaml` | Every input, labelled observed or assumption, with its source |
 | `i18n/en.yaml`, `i18n/vi.yaml` | All interface text in English and Vietnamese |
-| `data/scripts.yaml` | Speaker script shown in the Presentation tab (copied from `_build/scripts.yaml`) |
 | `assets/` | Workflow diagrams (EN, VI), hero illustration, `links.yaml` (deck and hub links) |
 | `materials/` | Put the PDFs, Excel and term sheet here to enable the download buttons online |
 

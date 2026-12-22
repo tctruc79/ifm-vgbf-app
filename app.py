@@ -246,9 +246,10 @@ with tab_sl:
 # ------------------------------------------------------------------ application
 with tab_app:
     st.markdown(f"<div class='crumb'>{T('crumb_app')}</div>", unsafe_allow_html=True)
-    s0, s1, s2, s3, s4, s5 = st.tabs(L["sub"])
+    # order: what it costs, what drives the gap, how to close it, the credit safety net, the tenor, the bank
+    t_cost, t_hedge, t_opt, t_def, t_tenor, t_bank = st.tabs(L["sub"])
 
-    with s0:  # cost stack
+    with t_cost:
         st.markdown(T("stack_intro"))
         lines = [("spread", "spread"), ("coupon", "coupon"), ("pcg", "pcg"), ("issue", "issue"), ("running", "running"),
                  ("wht", "wht"), ("margin", "margin"), ("usd_allin", "usd_allin"), ("hedge", "hedge"),
@@ -267,7 +268,7 @@ with tab_app:
         st.plotly_chart(fig, width="stretch")
         st.info(T("stack_cip", diff=pct(P["vnd_funding_cost"] - P["ust7"]), margin=pct(R["bank_margin"])))
 
-    with s1:  # options
+    with t_opt:
         st.markdown(T("opt_intro"))
         nw = stack(P, grossup=False)
         base = stack(P)
@@ -286,7 +287,7 @@ with tab_app:
         st.plotly_chart(fig, width="stretch")
         st.markdown(fill_placeholders(T("opt_why")))
 
-    with s2:  # hedge sensitivity
+    with t_hedge:
         st.markdown(T("hedge_intro"))
         hs = [Fr(x, 1000) for x in range(10, 46)]
         fig = go.Figure()
@@ -301,7 +302,7 @@ with tab_app:
         table([[pct(d["d"]), pct(stack(P, enhanced=GUAR, grossup=not EXEMPT)["usd_allin"] + d["d"])] for d in R["dep_rows"]],
               [T("col_dep"), T("col_cost")])
 
-    with s3:  # tenor
+    with t_tenor:
         st.markdown(T("tenor_intro"))
         names = [T("tenor.t7"), T("tenor.t10"), T("tenor.t10r")]
         rows = []
@@ -313,12 +314,12 @@ with tab_app:
         table(rows, [T("col_line")] + names)
         st.markdown(T("tenor_why"))
 
-    with s4:  # credit
+    with t_def:
         st.markdown(T("credit_intro", loss=fmt(R["loss_per_default"]), cap=fmt(R["guaranteed_usd"]), k=R["defaults_absorbed"]))
         table([[row["k"], fmt(row["loss"]), fmt(row["guarantor"]), fmt(row["investors"]), pct(row["inv_pct"])] for row in R["credit_rows"]],
               [T("col_k"), T("col_loss"), T("col_guar"), T("col_inv"), T("col_invpct")])
 
-    with s5:  # VGB Bank
+    with t_bank:
         st.markdown(T("bank_intro"))
         table([[T("vb.income"), fmt(R["fac_income"])], [T("vb.opex"), fmt(-P["opex_usd"])], [T("vb.pretax"), fmt(R["fac_pretax"])],
                [T("vb.after_vifc"), fmt(R["fac_after_vifc"])], [T("vb.after_std"), fmt(R["fac_after_std"])],

@@ -14,7 +14,7 @@ map_body: |
   - **💻 Application**: an interactive calculator. Move the sliders on the left and every table and chart updates.
   - **📦 Materials**: the three guides, the Excel model, the term sheet and the explainer.
 tabs: ["🏠 Overview", "📽️ Presentation", "💻 Application", "📦 Materials"]
-sub: ["Cost stack", "Four FX routes", "Hedge sensitivity", "7 vs 10 years", "Defaults", "VGB Bank"]
+sub: ["1 · Cost stack", "2 · Hedge sensitivity", "3 · Four FX routes", "4 · Defaults", "5 · 7 vs 10 years", "6 · VGB Bank"]
 crumb_overview: "Start here · the whole project on one page"
 crumb_slides: "For the presentation on 27/12 · 15 minutes, five speakers"
 crumb_app: "Report section 2.3 · numbers change with the sliders on the left"

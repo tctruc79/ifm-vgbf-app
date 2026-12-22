@@ -15,7 +15,7 @@ map_body: |
   - **💻 Ứng dụng**: máy tính tương tác. Kéo các thanh trượt bên trái thì mọi bảng và biểu đồ cập nhật.
   - **📦 Tài liệu**: ba tài liệu hướng dẫn, mô hình Excel, term sheet và bản giải thích.
 tabs: ["🏠 Tổng quan", "📽️ Thuyết trình", "💻 Ứng dụng", "📦 Tài liệu"]
-sub: ["Cấu phần chi phí", "Bốn cách xử lý tỷ giá", "Độ nhạy phòng ngừa", "7 so với 10 năm", "Vỡ nợ", "VGB Bank"]
+sub: ["1 · Cấu phần chi phí", "2 · Độ nhạy phòng ngừa", "3 · Bốn cách xử lý tỷ giá", "4 · Vỡ nợ", "5 · 7 so với 10 năm", "6 · VGB Bank"]
 crumb_overview: "Bắt đầu ở đây · toàn bộ đồ án trên một trang"
 crumb_slides: "Cho buổi thuyết trình 27/12 · 15 phút, năm người nói"
 crumb_app: "Mục 2.3 của báo cáo · con số thay đổi theo các thanh trượt bên trái"

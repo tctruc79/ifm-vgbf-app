@@ -352,6 +352,22 @@ with tab_mt:
     links = load_yaml("assets/links.yaml") or {}
     if links.get("hub_url"):
         st.link_button(T("mt_hub"), links["hub_url"])
+    DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+
+    def dl(fn, mime, primary=False):
+        p = HERE / "materials" / fn
+        if not p.exists():
+            p = HERE.parent / fn
+        if p.exists():
+            st.download_button(f"⬇️ {fn}", p.read_bytes(), file_name=fn, mime=mime, key=f"dl_{fn}",
+                               type="primary" if primary else "secondary")
+
+    # the group report the lecturer receives comes first
+    st.markdown(f"#### {T('mt_report')}")
+    st.caption(T("mt_report_note"))
+    dl("IFM_GreenBond_Group_Report.docx", DOCX, True)
+    dl("IFM_GreenBond_Group_Report.pdf", "application/pdf", True)
+    st.markdown(f"#### {T('mt_other')}")
     files = [("IFM_Project_01_Topic_and_Implementation_Guide.pdf", "application/pdf"),
              ("IFM_Project_02_FAQ_Explained.pdf", "application/pdf"),
              ("IFM_Project_03_Expected_QA_Thay_Vu.pdf", "application/pdf"),
@@ -359,10 +375,6 @@ with tab_mt:
              ("IFM_GreenBond_Term_Sheet.docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
              ("GiaiThich.pdf", "application/pdf")]
     for fn, mime in files:
-        p = HERE / "materials" / fn
-        if not p.exists():
-            p = HERE.parent / fn
-        if p.exists():
-            st.download_button(f"⬇️ {fn}", p.read_bytes(), file_name=fn, mime=mime, key=f"dl_{fn}")
+        dl(fn, mime)
 
 st.markdown(f"<div class='foot'>{T('footer')}</div>", unsafe_allow_html=True)

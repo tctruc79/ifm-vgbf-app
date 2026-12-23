@@ -13,7 +13,7 @@ map_body: |
   - **🏠 Tổng quan**: vấn đề, sản phẩm, quy trình và khuyến nghị của nhóm, trên một trang.
   - **📽️ Thuyết trình**: toàn bộ slide kèm hình động; nút Notes hiện lời nói của từng slide.
   - **💻 Ứng dụng**: máy tính tương tác. Kéo các thanh trượt bên trái thì mọi bảng và biểu đồ cập nhật.
-  - **📦 Tài liệu**: ba tài liệu hướng dẫn, mô hình Excel, term sheet và bản giải thích.
+  - **📦 Tài liệu**: báo cáo nhóm nộp Thầy, ba tài liệu hướng dẫn, mô hình Excel, term sheet và bản giải thích.
 tabs: ["🏠 Tổng quan", "📽️ Thuyết trình", "💻 Ứng dụng", "📦 Tài liệu"]
 sub: ["1 · Cấu phần chi phí", "2 · Độ nhạy phòng ngừa", "3 · Bốn cách xử lý tỷ giá", "4 · Vỡ nợ", "5 · 7 so với 10 năm", "6 · VGB Bank"]
 crumb_overview: "Bắt đầu ở đây · toàn bộ đồ án trên một trang"
@@ -160,5 +160,8 @@ vb:
 bank_note: "Mỏng nhưng dương. Thuế suất VIFC giúp VGB Bank nhưng quá nhỏ để thay đổi giá cho bên vay."
 
 mt_hub: "🗂️ Mở Project Hub"
+mt_report: "📄 Báo cáo nhóm nộp Thầy"
+mt_report_note: "File Word là bản nộp; file PDF là cùng báo cáo đó để đọc và in."
+mt_other: "📚 Tài liệu khác"
 mt_missing: "không tìm thấy: hãy chép vào materials/"
 footer: "VGB Bank, bên bảo lãnh, quỹ kiểu TCX và sáu dự án đều là giả định. Tổ chức thật chỉ được trích dẫn như tiền lệ hoặc nguồn. Mọi con số lấy từ assumptions.yaml qua model.py."

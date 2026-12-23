@@ -12,7 +12,7 @@ map_body: |
   - **🏠 Overview**: the problem, the product, the workflow and our recommendation, on one page.
   - **📽️ Presentation**: the whole slide deck with its animations; Notes shows what is said on each slide.
   - **💻 Application**: an interactive calculator. Move the sliders on the left and every table and chart updates.
-  - **📦 Materials**: the three guides, the Excel model, the term sheet and the explainer.
+  - **📦 Materials**: the group report to submit, the three guides, the Excel model, the term sheet and the explainer.
 tabs: ["🏠 Overview", "📽️ Presentation", "💻 Application", "📦 Materials"]
 sub: ["1 · Cost stack", "2 · Hedge sensitivity", "3 · Four FX routes", "4 · Defaults", "5 · 7 vs 10 years", "6 · VGB Bank"]
 crumb_overview: "Start here · the whole project on one page"
@@ -159,5 +159,8 @@ vb:
 bank_note: "Thin but positive. The VIFC tax rate helps VGB Bank but is too small to change the borrower's price."
 
 mt_hub: "🗂️ Open the Project Hub"
+mt_report: "📄 Group report to submit to the lecturer"
+mt_report_note: "The Word file is the one we submit; the PDF is the same report for reading and printing."
+mt_other: "📚 Other materials"
 mt_missing: "not found: copy it into materials/"
 footer: "VGB Bank, the guarantor, the TCX-type fund and the six projects are hypothetical. Real organisations are cited only as precedents or sources. All numbers come from assumptions.yaml through model.py."

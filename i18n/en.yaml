@@ -135,7 +135,7 @@ tenor:
   bank: "Bank loan"
   gap: "Gap vs bank loan"
   be_free: "Break-even hedge with tax exemption"
-  shock_gap: "Gap if bank rates rise 2.5% from year 3"
+  shock_gap: "Gap if bank interest rates rise 2.5% from year 3"
 tenor_why: "The middle column looks cheaper only because the model keeps the VND funding cost fixed. The right-hand column takes both add-ons from market curves (US investment-grade spreads, FRED; Vietnam government bonds, 7y 4.34% to 10y 4.47%), so it is the credible ten-year case. Onshore swaps are advertised only up to 5 years (VietinBank), so ten to fifteen years go in stage 3 of the roadmap."
 
 credit_intro: "Each default loses USD {loss} after recovery. The guarantee covers USD {cap}, so it absorbs {k} defaults."

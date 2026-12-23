@@ -136,7 +136,7 @@ tenor:
   bank: "Vay ngân hàng"
   gap: "Chênh lệch so với vay ngân hàng"
   be_free: "Phí phòng ngừa hòa vốn khi miễn thuế"
-  shock_gap: "Chênh lệch nếu lãi ngân hàng tăng 2.5% từ năm 3"
+  shock_gap: "Chênh lệch nếu lãi suất ngân hàng tăng 2.5% từ năm 3"
 tenor_why: "Cột giữa trông rẻ hơn chỉ vì mô hình giữ nguyên chi phí vốn VND. Cột bên phải lấy cả hai phần cộng thêm từ đường cong thị trường (chênh lệch trái phiếu doanh nghiệp Mỹ hạng đầu tư, FRED; trái phiếu Chính phủ Việt Nam, 7 năm 4.34% lên 10 năm 4.47%), nên là trường hợp mười năm đáng tin. Hoán đổi trong nước chỉ được chào tới 5 năm (VietinBank), nên kỳ hạn mười đến mười lăm năm được đưa vào giai đoạn 3 của lộ trình."
 
 credit_intro: "Mỗi vụ vỡ nợ lỗ USD {loss} sau thu hồi. Bảo lãnh che USD {cap}, nên gánh được {k} vụ vỡ nợ."

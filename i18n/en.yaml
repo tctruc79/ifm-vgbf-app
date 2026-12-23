@@ -41,7 +41,7 @@ in:
   pooled_hedge_target: ["Pooled hedge target, option 3 (%)", "Target cost of the pooled tender with a TCX-type fund; not a market price."]
 
 kpi:
-  vnd: ["VGBF cost in VND terms", "USD all-in cost plus the hedge: what the developer really pays a year."]
+  vnd: ["VGBF cost in VND terms", "USD all-in cost plus the hedge: what the solar company really pays a year."]
   bank: ["Onshore bank loan", "Floating VND loan, rate plus the upfront fee spread over seven years."]
   gap: ["Gap vs bank loan", "Positive = the Facility is dearer. Percentage points a year."]
   be: ["Break-even hedge cost", "The hedge cost at which the Facility costs the same as the bank loan."]
@@ -53,7 +53,7 @@ pill_be: "today {h}"
 
 ov_problem_title: "😟 The problem"
 ov_problem: |
-  A developer building **USD {{r.loan_usd}}** of rooftop solar has plants that run 20–25 years.
+  A company building **USD {{r.loan_usd}}** of rooftop solar has plants that run 20–25 years.
   - **Size**: too small to issue a bond that international funds will buy.
   - **Rating**: unrated, so investors would ask {{p%.spread_plain}} over US Treasuries.
   - **Currency**: it earns VND, while foreign money comes in dollars.
@@ -122,7 +122,7 @@ hedge_axis: "Hedge cost (% a year)"
 today: "today"
 target: "pooled target"
 hedge_be: "Break-even hedge: **{be}**. Today: **{today}**. The hedge must fall by **{cut}**."
-unhedged_title: "**Unhedged dollar loan**: the developer pays the USD cost plus the VND depreciation."
+unhedged_title: "**Unhedged dollar loan**: the company pays the USD cost plus the VND depreciation."
 col_dep: "VND depreciation a year"
 
 tenor_intro: "Seven years is our choice; ten years is a sensitivity."

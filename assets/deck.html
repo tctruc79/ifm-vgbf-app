@@ -319,6 +319,17 @@ section.cover.part { padding-right: 900px; }
 .cards.three.cond .card .why { margin-top: 10px; padding-top: 10px; border-top: 1px dashed rgba(23,59,43,.22); font-size: 21px; line-height: 1.3; color: #4a5a4d; }
 .cards.three.cond .card .why b { color: #b23a1a; }
 .panel.slim.tight .statement b { font-weight: 700; } .panel.slim.tight .statement b.hr { color: #ffb38a; } .panel.slim.tight .statement b.hg { color: #b5e08c; }
+
+/* slide 21: an "ends when / why" line on each stage and test card, as on slide 22 */
+.card.stage .why, .cards.four.kpi4 .card .why { margin-top: 10px; padding-top: 8px; border-top: 1px dashed rgba(23,59,43,.22); line-height: 1.3; color: #4a5a4d; }
+.card.stage .why { font-size: 20px; margin-top: 12px; }
+.cards.four.kpi4 .card .why { font-size: 19px; }
+.card.stage .why b, .cards.four.kpi4 .card .why b { color: #b23a1a; }
+#roadmap .stage ul.tick { gap: 4px; } #roadmap .card.stage { padding-top: 20px; padding-bottom: 18px; }
+#roadmap .cards.four.kpi4 .card { padding-top: 18px; padding-bottom: 18px; } #roadmap .cards.four.kpi4 .card .why { margin-top: 8px; padding-top: 6px; }
+#roadmap .kpi-head { margin: 18px 0 10px; }
+#roadmap { padding-bottom: 70px; } #roadmap .cards { flex: none; }
+#roadmap .kpi4 .card .body { margin-bottom: 0; } #roadmap .kpi4 .card .stat { margin-bottom: 4px; } #roadmap .kpi4 .ksrc { padding-top: 10px; }
 </style></head><body><div id="stage"><section id="cover" class="cover" data-transition="fade">
 
 <p class="eyebrow">INTERNATIONAL FINANCE · VNP · FINAL GROUP PROJECT</p>
@@ -493,20 +504,20 @@ section.cover.part { padding-right: 900px; }
 
 </section><section id="roadmap" class="content" data-transition="push">
 <p class="eyebrow">PART 5 · IMPLEMENTATION</p><h2 class="title">Prepare in H1 2027, pilot in H2, extend from 2028.</h2><div class="rule"></div>
-<div style="height:156px"></div>
+<div style="height:132px;flex:none"></div>
 <div class="cards three">
-<div class="card tone-g stage"><ul class="tick"><li>VIFC licence</li><li>Green framework and SPO</li><li>Guarantor term sheet</li><li>Pooled hedge tender</li></ul></div>
-<div class="card tone-b stage"><ul class="tick"><li>USD 150,000,000 bond</li><li>Six solar loans drawn</li><li>First impact report</li></ul></div>
-<div class="card tone-y stage"><ul class="tick"><li>Repeat issues every 12–18 months</li><li>10–15-year tenors</li></ul></div>
+<div class="card tone-g stage"><ul class="tick"><li>VIFC licence for VGB Bank</li><li>Green framework + SPO review</li><li>Guarantor signs the term sheet</li><li>One hedge tender for all six</li></ul><p class="why"><b>Ends when:</b> all four are ready.</p></div>
+<div class="card tone-b stage"><ul class="tick"><li>Issue the USD 150,000,000 bond</li><li>Lend to the six solar projects</li><li>Publish the first impact report</li></ul><p class="why"><b>Then:</b> check the four tests below.</p></div>
+<div class="card tone-y stage"><ul class="tick"><li>A new bond every 12–18 months</li><li>Longer loans: 10–15 years</li></ul><p class="why"><b>Only if:</b> the pilot passes the four tests.</p></div>
 </div>
 <p class="kpi-head">THE PILOT SUCCEEDS IF <span class="kh2">· tests 1–2 come from our model, tests 3–4 are targets we set</span></p>
 <div class="cards four kpi4">
-<div class="card tone-g"><p class="stat small cnt" style="color:transparent">≤ 10.5714%</p><p class="body">VGBF cost at launch: no more than the bank loan</p><p class="ksrc m">Model: the bank loan's cost</p></div>
-<div class="card tone-o"><p class="stat small cnt" style="color:transparent">≤ 2.1890%</p><p class="body">seven-year hedge price with the tax exemption; ≤ 1.8085% without</p><p class="ksrc m">Model: break-even hedge</p></div>
-<div class="card tone-b"><p class="stat small cnt" style="color:transparent">≥ 60%</p><p class="body">foreign investors in the book</p><p class="ksrc t">Our target</p></div>
-<div class="card tone-y"><p class="stat small cnt" style="color:transparent">≤ 1 of 6</p><p class="body">projects fail to repay by year 3: the guarantee still covers 2 more</p><p class="ksrc t">Our target</p></div>
+<div class="card tone-g"><p class="stat small cnt" style="color:transparent">≤ 10.5714%</p><p class="body">VGBF all-in cost at launch</p><p class="why"><b>Why:</b> no dearer than the bank loan</p><p class="ksrc m">Model: the bank loan's cost</p></div>
+<div class="card tone-o"><p class="stat small cnt" style="color:transparent">≤ 2.1890%</p><p class="body">7-year hedge price with the tax exemption (≤ 1.8085% without)</p><p class="why"><b>Why:</b> break-even with the bank loan</p><p class="ksrc m">Model: break-even hedge</p></div>
+<div class="card tone-b"><p class="stat small cnt" style="color:transparent">≥ 60%</p><p class="body">of the bond bought by foreign investors</p><p class="why"><b>Why:</b> the VIFC is for foreign money</p><p class="ksrc t">Our target</p></div>
+<div class="card tone-y"><p class="stat small cnt" style="color:transparent">≤ 1 of 6</p><p class="body">projects fail to repay by year 3</p><p class="why"><b>Why:</b> 2 more are still covered</p><p class="ksrc t">Our target</p></div>
 </div><div class="foot"><p class="src"></p><p class="num">21 / 35</p></div>
-<iframe class="embed" data-k="46" style="position:absolute; left:128px; top:268px; width:1664px; height:132px" title="animated figure"></iframe><iframe class="embed" data-k="47" style="position:absolute; left:415px; top:660px; width:140px; height:140px" title="animated figure"></iframe><iframe class="embed" data-k="48" style="position:absolute; left:836px; top:660px; width:140px; height:140px" title="animated figure"></iframe><iframe class="embed" data-k="49" style="position:absolute; left:1257px; top:660px; width:140px; height:140px" title="animated figure"></iframe><iframe class="embed" data-k="50" style="position:absolute; left:1678px; top:660px; width:140px; height:140px" title="animated figure"></iframe><iframe class="embed" data-k="51" style="position:absolute; left:157px; top:724px; width:1614px; height:62px" title="animated figure"></iframe>
+<iframe class="embed" data-k="46" style="position:absolute; left:128px; top:268px; width:1664px; height:132px" title="animated figure"></iframe><iframe class="embed" data-k="47" style="position:absolute; left:415px; top:667px; width:140px; height:140px" title="animated figure"></iframe><iframe class="embed" data-k="48" style="position:absolute; left:836px; top:667px; width:140px; height:140px" title="animated figure"></iframe><iframe class="embed" data-k="49" style="position:absolute; left:1257px; top:667px; width:140px; height:140px" title="animated figure"></iframe><iframe class="embed" data-k="50" style="position:absolute; left:1678px; top:667px; width:140px; height:140px" title="animated figure"></iframe><iframe class="embed" data-k="51" style="position:absolute; left:157px; top:731px; width:1614px; height:62px" title="animated figure"></iframe>
 
 </section><section id="recommendation" class="content" data-transition="push">
 <p class="eyebrow">PART 5 · RECOMMENDATION</p><h2 class="title">We recommend a pilot, under three conditions.</h2><div class="rule"></div>

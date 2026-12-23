@@ -97,7 +97,7 @@ stack:
 col_line: "Dòng"
 col_value: "Giá trị"
 bank_short: "Vay ngân hàng"
-stack_cip: "Ngang giá lãi suất có phòng ngừa: phí phòng ngừa bằng chênh lệch chi phí vốn {diff} cộng biên, nên lãi suất Mỹ bị triệt tiêu. Facility chỉ thắng khi chênh lệch tín dụng và chi phí của nó nhỏ hơn biên của chính ngân hàng, {margin}."
+stack_cip: "Ngang giá lãi suất có phòng ngừa: phí phòng ngừa bằng chênh lệch chi phí vốn {diff} cộng biên, nên lãi suất USD bị triệt tiêu. Facility chỉ thắng khi chênh lệch tín dụng và chi phí của nó nhỏ hơn biên của chính ngân hàng, {margin}."
 
 opt_intro: "Bốn cách xử lý tỷ giá, trong một bảng. Cách 3 là thiết kế chính; mỗi cách còn lại có một vai trò."
 opt:

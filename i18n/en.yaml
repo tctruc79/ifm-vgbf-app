@@ -96,7 +96,7 @@ stack:
 col_line: "Line"
 col_value: "Value"
 bank_short: "Bank loan"
-stack_cip: "Covered interest parity: the hedge costs the funding difference of {diff} plus a margin, so the US rate cancels. The Facility wins only if its spread and costs are smaller than the bank's own margin of {margin}."
+stack_cip: "Covered interest parity: the hedge costs the funding difference of {diff} plus a margin, so the USD rate cancels. The Facility wins only if its spread and costs are smaller than the bank's own margin of {margin}."
 
 opt_intro: "Four ways to handle the currency, in one table. Option 3 is the main design; each other route has a role."
 opt:

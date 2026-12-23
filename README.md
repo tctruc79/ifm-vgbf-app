@@ -16,7 +16,7 @@ streamlit run app.py
 
 | Sidebar control | What it shows |
 |---|---|
-| US Treasury yield, VND funding cost, dealer margin | Covered interest parity: the US rate enters the coupon and leaves through the hedge |
+| US Treasury yield, VND funding cost, dealer margin | Covered interest parity: the USD rate enters the coupon and leaves through the hedge |
 | Guarantee on/off, spreads, guarantee fee | What the 30% first-loss guarantee is worth |
 | Bank loan rate, VGB Bank margin | The baseline and the provider's margin |
 | Contractor-tax exemption, pooled hedge target | The policy proposal and option 3 (the main FX design) |

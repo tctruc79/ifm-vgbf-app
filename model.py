@@ -203,7 +203,7 @@ def compute(p: dict) -> dict:
     r["fac_breakeven_margin"] = p["opex_usd"] / B
     r["fac_tax_saving_pct"] = r["fac_tax_saving_exempt"] / B
 
-    # ---- FX design options (decision 06/12/2026: option 3 is the main design) ----
+    # ---- Currency hedge design options (decision 06/12/2026: option 3 is the main design) ----
     w = p["wht_rate"]
     nw = stack(p, grossup=False)                                      # with contractor-tax exemption
     r["opt0_vnd"], r["opt0_gap"] = base["vnd_allin"], base["gap"]     # each project hedges at market

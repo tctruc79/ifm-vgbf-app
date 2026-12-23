@@ -169,8 +169,8 @@ scenarios:
     type: assumption
     basis: "Stress scenario, our choice: investors demand 0.50% more after a sovereign or sector rating action. Mild against March 2020, when Vietnam's sovereign CDS rose from about 70 bp in mid-February to over 300 bp at the end of March before easing to 217 bp in late May (KB Securities Vietnam, 28/05/2020)."
 
-# Decision 06/12/2026: 7-year tenor; FX design = option 3 (pooled hedging channel) as the main design;
-# the other three FX routes are kept as compared alternatives (base / REDESIGN / extension).
+# Decision 06/12/2026: 7-year tenor; currency hedge design = option 3 (pooled hedging channel) as the main design;
+# the other three currency hedge routes are kept as compared alternatives (base / REDESIGN / extension).
 options:
   pooled_hedge_target:
     value: 0.02

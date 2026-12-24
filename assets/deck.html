@@ -180,10 +180,10 @@ section.cover.part { padding-right: 900px; }
 .part-track { display: flex; gap: 12px; margin-top: 40px; animation: rise 600ms 320ms ease-out both; }
 .part-track span { font-size: 22px; font-weight: 600; padding: 8px 18px; border-radius: 999px; background: #e4eadc; color: #8a9a82; white-space: nowrap; }
 .part-track span.on { background: var(--pc); color: #fff; box-shadow: 0 10px 22px -10px var(--pc); }
-/* rainbow numbers: each part's number runs through its slice of the rainbow, and the slice drifts slowly */
-.part-num.rainbow { background: linear-gradient(in oklch 100deg, var(--g1) 8%, var(--g2) 92%); background-size: 125% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; animation: rise 700ms ease-out both, rbshift 5s ease-in-out 700ms infinite alternate; filter: drop-shadow(0 14px 14px color-mix(in srgb, var(--g1) 50%, transparent)) drop-shadow(0 4px 26px color-mix(in srgb, var(--g2) 30%, transparent)); }
-@keyframes rbshift { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
-.part-track span.on { background: linear-gradient(in oklch 100deg, var(--g1), var(--g2)); box-shadow: 0 10px 22px -10px var(--g1); }
+/* part covers: number and pills in the agenda colours (01 red, 02 orange, 03 yellow, 04 green, 05 blue), glossy like the agenda badges */
+.part-num.agc { background: linear-gradient(180deg, color-mix(in srgb, var(--pc) 62%, #fff) 0%, var(--pc) 48%, color-mix(in srgb, var(--pc) 82%, #000) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; filter: drop-shadow(0 14px 14px color-mix(in srgb, var(--pc) 50%, transparent)) drop-shadow(0 2px 24px color-mix(in srgb, var(--pc) 30%, transparent)); }
+.part-track span { background: color-mix(in srgb, var(--pc) 15%, #fff); color: var(--pk); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--pc) 35%, transparent); }
+.part-track span.on { background: linear-gradient(180deg, color-mix(in srgb, var(--pc) 72%, #fff), var(--pc) 55%, color-mix(in srgb, var(--pc) 88%, #000)); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.28); box-shadow: 0 10px 22px -10px var(--pc), 0 0 18px -4px color-mix(in srgb, var(--pc) 60%, transparent); }
 .tbl.nwh th { white-space: nowrap; }
 /* slides 20-22 (risks, roadmap, recommendation), redesigned 22/12 */
 .tbl.risk td { vertical-align: middle; }
@@ -367,11 +367,11 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p1" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 1 OF 5</p>
-<p class="part-num rainbow" style="--pc:#e53935;--g1:#e53935;--g2:#fb8c00">01</p>
+<p class="part-num agc" style="--pc:#e53935">01</p>
 <h1 class="cover-title">The problem and&nbsp;<br>our question</h1>
 <div class="rule"></div>
 <p class="lead">A USD 25m solar project · the evidence · our research question</p>
-<div class="part-track"><span class="on" style="--pc:#e53935;--g1:#e53935;--g2:#fb8c00">01 Problem</span><span class="" style="--pc:#ef6c00;--g1:#fb8c00;--g2:#f9a825">02 Theory</span><span class="" style="--pc:#e0a100;--g1:#f9a825;--g2:#43a047">03 Product</span><span class="" style="--pc:#2e7d32;--g1:#43a047;--g2:#1e88e5">04 Numbers</span><span class="" style="--pc:#1565c0;--g1:#1e88e5;--g2:#8e24aa">05 Risks</span></div>
+<div class="part-track"><span class="on" style="--pc:#e53935;--pk:#e53935">01 Problem</span><span class="" style="--pc:#fb8c00;--pk:#ef6c00">02 Theory</span><span class="" style="--pc:#fdd835;--pk:#e0a100">03 Product</span><span class="" style="--pc:#43a047;--pk:#2e7d32">04 Numbers</span><span class="" style="--pc:#1e88e5;--pk:#1565c0">05 Risks</span></div>
 
 <iframe class="embed" data-k="2" style="position:absolute; left:1000px; top:120px; width:840px; height:840px" title="animated figure"></iframe>
 
@@ -406,11 +406,11 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p2" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 2 OF 5</p>
-<p class="part-num rainbow" style="--pc:#ef6c00;--g1:#fb8c00;--g2:#f9a825">02</p>
+<p class="part-num agc" style="--pc:#fb8c00">02</p>
 <h1 class="cover-title">Theory and&nbsp;<br>why the VIFC</h1>
 <div class="rule"></div>
 <p class="lead">Four course concepts · covered interest parity · what the VIFC allows</p>
-<div class="part-track"><span class="" style="--pc:#e53935;--g1:#e53935;--g2:#fb8c00">01 Problem</span><span class="on" style="--pc:#ef6c00;--g1:#fb8c00;--g2:#f9a825">02 Theory</span><span class="" style="--pc:#e0a100;--g1:#f9a825;--g2:#43a047">03 Product</span><span class="" style="--pc:#2e7d32;--g1:#43a047;--g2:#1e88e5">04 Numbers</span><span class="" style="--pc:#1565c0;--g1:#1e88e5;--g2:#8e24aa">05 Risks</span></div>
+<div class="part-track"><span class="" style="--pc:#e53935;--pk:#e53935">01 Problem</span><span class="on" style="--pc:#fb8c00;--pk:#ef6c00">02 Theory</span><span class="" style="--pc:#fdd835;--pk:#e0a100">03 Product</span><span class="" style="--pc:#43a047;--pk:#2e7d32">04 Numbers</span><span class="" style="--pc:#1e88e5;--pk:#1565c0">05 Risks</span></div>
 
 <iframe class="embed" data-k="11" style="position:absolute; left:1000px; top:120px; width:840px; height:840px" title="animated figure"></iframe>
 
@@ -434,11 +434,11 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p3" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 3 OF 5</p>
-<p class="part-num rainbow" style="--pc:#e0a100;--g1:#f9a825;--g2:#43a047">03</p>
+<p class="part-num agc" style="--pc:#fdd835">03</p>
 <h1 class="cover-title">The product and&nbsp;<br>its currency hedge</h1>
 <div class="rule"></div>
 <p class="lead">Three pillars · how the money moves · four currency hedge routes</p>
-<div class="part-track"><span class="" style="--pc:#e53935;--g1:#e53935;--g2:#fb8c00">01 Problem</span><span class="" style="--pc:#ef6c00;--g1:#fb8c00;--g2:#f9a825">02 Theory</span><span class="on" style="--pc:#e0a100;--g1:#f9a825;--g2:#43a047">03 Product</span><span class="" style="--pc:#2e7d32;--g1:#43a047;--g2:#1e88e5">04 Numbers</span><span class="" style="--pc:#1565c0;--g1:#1e88e5;--g2:#8e24aa">05 Risks</span></div>
+<div class="part-track"><span class="" style="--pc:#e53935;--pk:#e53935">01 Problem</span><span class="" style="--pc:#fb8c00;--pk:#ef6c00">02 Theory</span><span class="on" style="--pc:#fdd835;--pk:#e0a100">03 Product</span><span class="" style="--pc:#43a047;--pk:#2e7d32">04 Numbers</span><span class="" style="--pc:#1e88e5;--pk:#1565c0">05 Risks</span></div>
 
 <iframe class="embed" data-k="16" style="position:absolute; left:1000px; top:120px; width:840px; height:840px" title="animated figure"></iframe>
 
@@ -466,11 +466,11 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p4" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 4 OF 5</p>
-<p class="part-num rainbow" style="--pc:#2e7d32;--g1:#43a047;--g2:#1e88e5">04</p>
+<p class="part-num agc" style="--pc:#43a047">04</p>
 <h1 class="cover-title">The numbers and scenarios</h1>
 <div class="rule"></div>
 <p class="lead">The cost stack today · scenarios · the value of fixed money</p>
-<div class="part-track"><span class="" style="--pc:#e53935;--g1:#e53935;--g2:#fb8c00">01 Problem</span><span class="" style="--pc:#ef6c00;--g1:#fb8c00;--g2:#f9a825">02 Theory</span><span class="" style="--pc:#e0a100;--g1:#f9a825;--g2:#43a047">03 Product</span><span class="on" style="--pc:#2e7d32;--g1:#43a047;--g2:#1e88e5">04 Numbers</span><span class="" style="--pc:#1565c0;--g1:#1e88e5;--g2:#8e24aa">05 Risks</span></div>
+<div class="part-track"><span class="" style="--pc:#e53935;--pk:#e53935">01 Problem</span><span class="" style="--pc:#fb8c00;--pk:#ef6c00">02 Theory</span><span class="" style="--pc:#fdd835;--pk:#e0a100">03 Product</span><span class="on" style="--pc:#43a047;--pk:#2e7d32">04 Numbers</span><span class="" style="--pc:#1e88e5;--pk:#1565c0">05 Risks</span></div>
 
 <iframe class="embed" data-k="24" style="position:absolute; left:1000px; top:120px; width:840px; height:840px" title="animated figure"></iframe>
 
@@ -500,11 +500,11 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p5" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 5 OF 5</p>
-<p class="part-num rainbow" style="--pc:#1565c0;--g1:#1e88e5;--g2:#8e24aa">05</p>
+<p class="part-num agc" style="--pc:#1e88e5">05</p>
 <h1 class="cover-title">Risks, roadmap, recommendation</h1>
 <div class="rule"></div>
 <p class="lead">Residual risks · a three-stage roadmap · the pilot and its conditions</p>
-<div class="part-track"><span class="" style="--pc:#e53935;--g1:#e53935;--g2:#fb8c00">01 Problem</span><span class="" style="--pc:#ef6c00;--g1:#fb8c00;--g2:#f9a825">02 Theory</span><span class="" style="--pc:#e0a100;--g1:#f9a825;--g2:#43a047">03 Product</span><span class="" style="--pc:#2e7d32;--g1:#43a047;--g2:#1e88e5">04 Numbers</span><span class="on" style="--pc:#1565c0;--g1:#1e88e5;--g2:#8e24aa">05 Risks</span></div>
+<div class="part-track"><span class="" style="--pc:#e53935;--pk:#e53935">01 Problem</span><span class="" style="--pc:#fb8c00;--pk:#ef6c00">02 Theory</span><span class="" style="--pc:#fdd835;--pk:#e0a100">03 Product</span><span class="" style="--pc:#43a047;--pk:#2e7d32">04 Numbers</span><span class="on" style="--pc:#1e88e5;--pk:#1565c0">05 Risks</span></div>
 
 <iframe class="embed" data-k="37" style="position:absolute; left:1000px; top:120px; width:840px; height:840px" title="animated figure"></iframe>
 

@@ -77,7 +77,7 @@ ov_statement: >-
 sl_open: "📽️ Mở bộ slide"
 sl_deck_title: "Toàn bộ slide"
 sl_download: "⬇️ Tải bộ slide (HTML)"
-sl_deck_caption: "Đủ 35 slide như lúc thuyết trình, kèm hình động. Bấm nút, hoặc bấm vào slide rồi dùng phím mũi tên; Notes hiện lời nói của từng slide (tiếng Anh, rồi tiếng Việt). File tải về mở bằng trình duyệt nào cũng được, không cần tài khoản."
+sl_deck_caption: "Đủ 36 slide như lúc thuyết trình, kèm hình động. Bấm nút, hoặc bấm vào slide rồi dùng phím mũi tên; Notes hiện lời nói của từng slide (tiếng Anh, rồi tiếng Việt). File tải về mở bằng trình duyệt nào cũng được, không cần tài khoản."
 
 stack_intro: "Chi phí mỗi năm của Facility, từng lớp một, tính theo tỷ lệ trên số tiền vay. Các thanh trượt và công tắc bên trái làm thay đổi nó."
 stack:

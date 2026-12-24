@@ -21,11 +21,11 @@ deal:
   pcg_coverage:
     value: 0.30
     type: assumption
-    basis: "Design choice: a first-loss guarantee covering the first 30% of losses on the whole pool (principal and interest), from an AA-rated development guarantor (hypothetical; GuarantCo-type). GuarantCo's single-issuer partial guarantees usually cover 50%-90% of principal (Green Guarantee Directory, GuarantCo PCG); for EVNFinance's Vietnamese green bond it guaranteed VND 1,150bn of a VND 1,725bn issue (PIDG, 2022). On a pool of six loans a 30% first loss already absorbs three full defaults at 40% recovery, so a smaller share is needed than for one issuer; a higher cover would cost more guarantee fee."
+    basis: "Design choice: a first-loss guarantee covering the first 30% of losses on the whole pool (principal and interest), from an AA-rated development guarantor (hypothetical; GuarantCo-type). GuarantCo's single-issuer partial guarantees usually cover 50%-90% of principal (Green Guarantee Directory, GuarantCo PCG); for EVNFinance's Vietnamese green bond it guaranteed VND 1,150bn of a VND 1,725bn issue (PIDG, 2022). On a pool of six loans a 30% first loss already absorbs three failed projects in full at 40% recovery, so a smaller share is needed than for one issuer; a higher cover would cost more guarantee fee."
   recovery_rate:
     value: 0.40
     type: assumption
-    basis: "Conservative assumption for recovery on a defaulted project loan after enforcing security over the plant and its revenue accounts. Between Vietnam's insolvency recovery of 21.3 cents per dollar (World Bank Doing Business 2020) and 65.6%-81.5% for emerging-market energy and project-finance loans (GEMs 1994-2024: energy 65.6%, East Asia & Pacific 70.7%, all 72.9%; Moody's 1983-2018 project finance: 79.5%, Basel 81.5%). Used only for the default illustration, not in pricing."
+    basis: "Conservative assumption for recovery on the loan of a project that fails to repay after enforcing security over the plant and its revenue accounts. Between Vietnam's insolvency recovery of 21.3 cents per dollar (World Bank Doing Business 2020) and 65.6%-81.5% for emerging-market energy and project-finance loans (GEMs 1994-2024: energy 65.6%, East Asia & Pacific 70.7%, all 72.9%; Moody's 1983-2018 project finance: 79.5%, Basel 81.5%). Used only for the failed-project illustration, not in pricing."
 
 market:
   ust7:

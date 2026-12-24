@@ -181,11 +181,7 @@ section.cover.part { padding-right: 900px; }
 .part-track span { font-size: 22px; font-weight: 600; padding: 8px 18px; border-radius: 999px; background: #e4eadc; color: #8a9a82; white-space: nowrap; }
 .part-track span.on { background: var(--pc); color: #fff; box-shadow: 0 10px 22px -10px var(--pc); }
 /* part covers: number and pills in the agenda colours (01 red, 02 orange, 03 yellow, 04 green, 05 blue), glossy like the agenda badges */
-.part-num.agc { position: relative; isolation: isolate; background: linear-gradient(180deg, color-mix(in srgb, var(--pc) 62%, #fff) 0%, var(--pc) 48%, color-mix(in srgb, var(--pc) 82%, #000) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
-/* glow and shadow as blurred copies of the digits behind them (works in Safari too, where filter on clipped text is dropped) */
-.part-num.agc::before, .part-num.agc::after { content: attr(data-n); position: absolute; left: 0; top: 0; z-index: -1; pointer-events: none; background: none; -webkit-background-clip: border-box; background-clip: border-box; }
-.part-num.agc::before { color: var(--pc); -webkit-text-fill-color: var(--pc); filter: blur(20px); opacity: 1; }
-.part-num.agc::after { color: color-mix(in srgb, var(--pc) 70%, #000); -webkit-text-fill-color: color-mix(in srgb, var(--pc) 70%, #000); transform: translateY(20px); filter: blur(14px); opacity: .45; }
+.part-num.agc { color: var(--pc); text-shadow: 0 0 6px color-mix(in srgb, var(--pc) 55%, transparent), 0 0 26px color-mix(in srgb, var(--pc) 75%, transparent), 0 18px 18px color-mix(in srgb, color-mix(in srgb, var(--pc) 70%, #000) 45%, transparent); }
 .part-track span { background: color-mix(in srgb, var(--pc) 15%, #fff); color: var(--pk); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--pc) 35%, transparent); }
 .part-track span.on { background: linear-gradient(180deg, color-mix(in srgb, var(--pc) 72%, #fff), var(--pc) 55%, color-mix(in srgb, var(--pc) 88%, #000)); color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.28); box-shadow: 0 10px 22px -10px var(--pc), 0 0 18px -4px color-mix(in srgb, var(--pc) 60%, transparent); }
 .tbl.nwh th { white-space: nowrap; }
@@ -371,7 +367,7 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p1" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 1 OF 5</p>
-<p class="part-num agc" data-n="01" style="--pc:#e53935">01</p>
+<p class="part-num agc" style="--pc:#e53935">01</p>
 <h1 class="cover-title">The problem and&nbsp;<br>our question</h1>
 <div class="rule"></div>
 <p class="lead">A USD 25m solar project · the evidence · our research question</p>
@@ -410,7 +406,7 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p2" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 2 OF 5</p>
-<p class="part-num agc" data-n="02" style="--pc:#fb8c00">02</p>
+<p class="part-num agc" style="--pc:#fb8c00">02</p>
 <h1 class="cover-title">Theory and&nbsp;<br>why the VIFC</h1>
 <div class="rule"></div>
 <p class="lead">Four course concepts · covered interest parity · what the VIFC allows</p>
@@ -438,7 +434,7 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p3" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 3 OF 5</p>
-<p class="part-num agc" data-n="03" style="--pc:#fdd835">03</p>
+<p class="part-num agc" style="--pc:#fdd835">03</p>
 <h1 class="cover-title">The product and&nbsp;<br>its currency hedge</h1>
 <div class="rule"></div>
 <p class="lead">Three pillars · how the money moves · four currency hedge routes</p>
@@ -470,7 +466,7 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p4" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 4 OF 5</p>
-<p class="part-num agc" data-n="04" style="--pc:#43a047">04</p>
+<p class="part-num agc" style="--pc:#43a047">04</p>
 <h1 class="cover-title">The numbers and scenarios</h1>
 <div class="rule"></div>
 <p class="lead">The cost stack today · scenarios · the value of fixed money</p>
@@ -504,7 +500,7 @@ section.cover.part { padding-right: 900px; }
 </section><section id="p5" class="cover part" data-transition="fade">
 
 <p class="eyebrow">PART 5 OF 5</p>
-<p class="part-num agc" data-n="05" style="--pc:#1e88e5">05</p>
+<p class="part-num agc" style="--pc:#1e88e5">05</p>
 <h1 class="cover-title">Risks, roadmap, recommendation</h1>
 <div class="rule"></div>
 <p class="lead">Residual risks · a three-stage roadmap · the pilot and its conditions</p>

@@ -15,7 +15,7 @@ map_body: |
   - **💻 Ứng dụng**: máy tính tương tác. Kéo các thanh trượt bên trái thì mọi bảng và biểu đồ cập nhật.
   - **📦 Tài liệu**: báo cáo nhóm nộp Thầy, ba tài liệu hướng dẫn, mô hình Excel, term sheet và bản giải thích.
 tabs: ["🏠 Tổng quan", "📽️ Thuyết trình", "💻 Ứng dụng", "📦 Tài liệu"]
-sub: ["1 · Cấu phần chi phí", "2 · Độ nhạy phòng ngừa", "3 · Bốn cách xử lý tỷ giá", "4 · Vỡ nợ", "5 · 7 so với 10 năm", "6 · VGB Bank"]
+sub: ["1 · Cấu phần chi phí", "2 · Độ nhạy phòng ngừa", "3 · Bốn cách xử lý tỷ giá", "4 · Không trả được nợ", "5 · 7 so với 10 năm", "6 · VGB Bank"]
 crumb_overview: "Bắt đầu ở đây · toàn bộ đồ án trên một trang"
 crumb_slides: "Cho buổi thuyết trình 27/12 · 15 phút, năm người nói"
 crumb_app: "Mục 2.3 của báo cáo · con số thay đổi theo các thanh trượt bên trái"
@@ -139,8 +139,8 @@ tenor:
   shock_gap: "Chênh lệch nếu lãi suất ngân hàng tăng 2.5% từ năm 3"
 tenor_why: "Cột giữa trông rẻ hơn chỉ vì mô hình giữ nguyên chi phí vốn VND. Cột bên phải lấy cả hai phần cộng thêm từ đường cong thị trường (chênh lệch trái phiếu doanh nghiệp Mỹ hạng đầu tư, FRED; trái phiếu Chính phủ Việt Nam, 7 năm 4.34% lên 10 năm 4.47%), nên là trường hợp mười năm đáng tin. Hoán đổi trong nước chỉ được chào tới 5 năm (VietinBank), nên kỳ hạn mười đến mười lăm năm được đưa vào giai đoạn 3 của lộ trình."
 
-credit_intro: "Mỗi vụ vỡ nợ lỗ USD {loss} sau thu hồi. Bảo lãnh che USD {cap}, nên gánh được {k} vụ vỡ nợ."
-col_k: "Số vụ vỡ nợ"
+credit_intro: "Mỗi dự án không trả được nợ lỗ USD {loss} sau thu hồi. Bảo lãnh che USD {cap}, nên gánh được {k} dự án như vậy."
+col_k: "Số dự án không trả được nợ"
 col_loss: "Tổng lỗ (USD)"
 col_guar: "Bên bảo lãnh trả"
 col_inv: "Nhà đầu tư mất"

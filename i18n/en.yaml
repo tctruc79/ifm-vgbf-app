@@ -14,7 +14,7 @@ map_body: |
   - **💻 Application**: an interactive calculator. Move the sliders on the left and every table and chart updates.
   - **📦 Materials**: the group report to submit, the three guides, the Excel model, the term sheet and the explainer.
 tabs: ["🏠 Overview", "📽️ Presentation", "💻 Application", "📦 Materials"]
-sub: ["1 · Cost stack", "2 · Hedge sensitivity", "3 · Four currency hedge routes", "4 · Defaults", "5 · 7 vs 10 years", "6 · VGB Bank"]
+sub: ["1 · Cost stack", "2 · Hedge sensitivity", "3 · Four currency hedge routes", "4 · Failed projects", "5 · 7 vs 10 years", "6 · VGB Bank"]
 crumb_overview: "Start here · the whole project on one page"
 crumb_slides: "For the presentation on 27/12 · 15 minutes, five speakers"
 crumb_app: "Report section 2.3 · numbers change with the sliders on the left"
@@ -138,8 +138,8 @@ tenor:
   shock_gap: "Gap if bank interest rates rise 2.5% from year 3"
 tenor_why: "The middle column looks cheaper only because the model keeps the VND funding cost fixed. The right-hand column takes both add-ons from market curves (US investment-grade spreads, FRED; Vietnam government bonds, 7y 4.34% to 10y 4.47%), so it is the credible ten-year case. Onshore swaps are advertised only up to 5 years (VietinBank), so ten to fifteen years go in stage 3 of the roadmap."
 
-credit_intro: "Each default loses USD {loss} after recovery. The guarantee covers USD {cap}, so it absorbs {k} defaults."
-col_k: "Defaults"
+credit_intro: "Each project that fails to repay loses USD {loss} after recovery. The guarantee covers USD {cap}, so it absorbs {k} such projects."
+col_k: "Failed projects"
 col_loss: "Total loss (USD)"
 col_guar: "Paid by guarantor"
 col_inv: "Lost by investors"

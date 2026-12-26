@@ -160,7 +160,7 @@ bank_note: "Thin but positive. The VIFC tax rate helps VGB Bank but is too small
 
 mt_hub: "🗂️ Open the Project Hub"
 mt_report: "📄 Group report to submit to the lecturer"
-mt_report_note: "The Word file is the one we submit; the PDF is the same report for reading and printing."
+mt_report_note: "The same report as the one we submit, in Word and PDF. Student IDs are left out here because this app is public."
 mt_other: "📚 Other materials"
 mt_missing: "not found: copy it into materials/"
 footer: "VGB Bank, the guarantor, the TCX-type fund and the six projects are hypothetical. Real organisations are cited only as precedents or sources. All numbers come from assumptions.yaml through model.py."

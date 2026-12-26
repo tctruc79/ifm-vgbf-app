@@ -13,7 +13,7 @@ deal:
   n_projects:
     value: 6
     type: assumption
-    basis: "Six mid-scale solar power projects only (mainly C&I rooftop solar portfolios; a ground-mounted farm only if it operates within year 1), because interest is due from year 1. Onshore wind (about 2.5 years to build) and battery storage (about two years) cannot earn revenue in time (Climate Change Authority via PV Tech, 05/09/2024; IEA, 29/05/2026). Each loan is the size of one onshore guaranteed green bond: Verdant VND 792bn (2026), BECIS VND 660bn (2026)."
+    basis: "Six mid-scale solar power projects only (mainly C&I rooftop solar portfolios; a ground-mounted farm only if it operates within year 1), because interest is due from year 1. Onshore wind (about 2.5 years to build) and battery storage (about two years) cannot earn revenue in time (Climate Change Authority via PV Tech, 05/09/2024; IEA, 29/05/2026). Each loan is close in size to recent onshore guaranteed green deals: Verdant VND 792bn of bonds (2026), BECIS VND 660bn of a bond and loans (2026)."
   tenor_years:
     value: 7
     type: assumption
@@ -85,7 +85,7 @@ onshore:
   bank_rate:
     value: 0.105
     type: assumption
-    basis: "Seven-year VND project loan, floating: base rate plus a fixed margin, reset every 3 months (Vietnamese banks reset every 1, 3, 6 or 12 months). 10.5% is the assumed 7-year average, between Techcombank's long-term base rates of 9.99%-10.80% by reset cycle (16/03/2026), the 9.6% medium/long-term reference of CCB Vietnam (25/11/2026) and the 11.5% first-year rate in a market survey (Báo Đấu thầu, 22/11/2026)."
+    basis: "Seven-year VND project loan, floating: base rate plus a fixed margin, reset every 3 months (Techcombank publishes base rates for resets of 1, 3 and 6 months). 10.5% is the assumed 7-year average, between Techcombank's long-term base rates of 9.99%-10.80% by reset cycle (16/03/2026), the 9.6% medium/long-term reference of CCB Vietnam (25/11/2026) and the 11.5% first-year rate in a market survey (Báo Đấu thầu, 22/11/2026)."
   bank_fee:
     value: 0.005
     type: assumption
@@ -103,7 +103,7 @@ pricing:
   greenium:
     value: 0.0001
     type: assumption
-    basis: "Green premium of 1 basis point: the global greenium fell below 1 bp in 2025 (IFC-Amundi, Emerging Market Green Bonds 2026)."
+    basis: "Green premium of 1 basis point: the global greenium fell below 1 bp in 2025 (IFC-Amundi, Emerging Market Sustainable Bonds, June 2026)."
   pcg_fee:
     value: 0.01
     type: assumption
@@ -127,11 +127,11 @@ pricing:
   wht_rate:
     value: 0.05
     type: observed
-    source: "Foreign contractor tax: 5% CIT on interest, including bond interest, paid to foreign organisations (Decree 320/2025/ND-CP Art. 12; Circular 20/2026/TT-BTC). No VIFC exemption for bond interest found in Decree 324/2025."
+    source: "Foreign contractor tax: 5% CIT on interest, including bond interest, paid to foreign organisations (Decree 320/2025/ND-CP Art. 12; Circular 20/2026/TT-BTC). The CIT Law 67/2025/QH15 and Decree 320/2025, Art. 4.10, exempt interest on green bonds; until it is confirmed in writing that this covers coupons a VIFC issuer pays to foreign investors, the base case keeps the 5%."
   facility_margin:
     value: 0.005
     type: assumption
-    basis: "On-lending margin of the Facility over its all-in USD funding cost; pays the servicing team and a return to the sponsor. Set equal to the 0.50% contractual spread the World Bank (IBRD) adds to its own funding cost when it on-lends (World Bank Treasury, IBRD lending rates and fees)."
+    basis: "On-lending margin of the Facility over its all-in USD funding cost; pays the servicing team and a return to the sponsor. Set equal to the 0.50% contractual spread the World Bank (IBRD) adds to its own funding cost when it on-lends (World Bank Treasury, Step-up Loan product note, 01/10/2026)."
   hedge_margin:
     value: 0.005
     type: assumption

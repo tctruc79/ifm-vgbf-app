@@ -114,7 +114,7 @@ col_gap: "Gap vs bank loan"
 col_role: "Role"
 opt_why: |
   **Why option 3?** It keeps all three pillars and attacks the real bottleneck, the hedge price.
-  Option 1 moves the currency risk to investors, who charge for it. Option 2 is cheapest, but Vietnamese law bans pricing power in USD except with export-processing buyers (Ordinance on Foreign Exchange Art. 22; Circular 32/2013 Art. 3, 4.12), so few clients qualify.
+  Option 1 moves the currency risk to investors, who charge for it. Option 2 is cheapest, but Vietnamese law bans pricing power in USD except with export-processing buyers (Law 23/2026/QH16; Circular 32/2013 Art. 3, 4.12), so few clients qualify.
   The {{p%.pooled_hedge_target}} hedge is a target that needs a development fund's support, not a market price.
 
 hedge_intro: "Move the hedge cost and see where the Facility meets the bank loan."

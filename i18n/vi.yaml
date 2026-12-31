@@ -115,7 +115,7 @@ col_gap: "Chênh lệch so với vay ngân hàng"
 col_role: "Vai trò"
 opt_why: |
   **Vì sao chọn cách 3?** Nó giữ cả ba trụ cột và đánh vào đúng nút thắt là giá phòng ngừa.
-  Cách 1 chuyển rủi ro tỷ giá cho nhà đầu tư, và họ đòi bù cho rủi ro đó. Cách 2 rẻ nhất, nhưng luật Việt Nam cấm định giá điện bằng USD, trừ khi bên mua là doanh nghiệp chế xuất (Pháp lệnh Ngoại hối Điều 22; Thông tư 32/2013 Điều 3, 4.12), nên rất ít khách hàng đủ điều kiện.
+  Cách 1 chuyển rủi ro tỷ giá cho nhà đầu tư, và họ đòi bù cho rủi ro đó. Cách 2 rẻ nhất, nhưng luật Việt Nam cấm định giá điện bằng USD, trừ khi bên mua là doanh nghiệp chế xuất (Luật 23/2026/QH16; Thông tư 32/2013 Điều 3, 4.12), nên rất ít khách hàng đủ điều kiện.
   Mức phòng ngừa {{p%.pooled_hedge_target}} là mục tiêu cần sự hỗ trợ của quỹ phát triển, không phải giá thị trường.
 
 hedge_intro: "Kéo phí phòng ngừa để xem Facility gặp khoản vay ngân hàng ở đâu."

@@ -6,7 +6,7 @@ hero_desc: >-
   VGB Bank, a hypothetical VIFC member bank, pools six mid-size solar power projects into one USD 150,000,000 seven-year green bond
   with a 30% first-loss guarantee, and tenders the projects' currency hedge as one block among onshore banks.
 group: "Group: Trần Chánh Trực · Nguyễn Ngọc Xuân Thảo · Nguyễn Hoàng Tuyết Nghi · Lê Hồng Nhung · Trần Thị Hoàng"
-date_line: "Ho Chi Minh City, 27 Dec 2026 · market data as of 25/11/2026"
+date_line: "Ho Chi Minh City, 31 Dec 2026 (revised) · market data as of 25/11/2026"
 map_title: "🗺️ Map of the app"
 map_body: |
   - **🏠 Overview**: the problem, the product, the workflow and our recommendation, on one page.
@@ -18,7 +18,7 @@ sub: ["1 · Cost stack", "2 · Hedge sensitivity", "3 · Four currency hedge rou
 crumb_overview: "Start here · the whole project on one page"
 crumb_slides: "For the presentation on 27/12 · 15 minutes, five speakers"
 crumb_app: "Report section 2.3 · numbers change with the sliders on the left"
-crumb_materials: "Everything submitted on 27/12"
+crumb_materials: "The submitted files, revised on 31/12/2026"
 
 sb_title: "Inputs"
 sb_note: "Base values come from assumptions.yaml. Values are in % a year."
@@ -76,7 +76,7 @@ ov_statement: >-
 sl_open: "📽️ Open the slide deck"
 sl_deck_title: "The whole deck"
 sl_download: "⬇️ Download the slides (HTML)"
-sl_deck_caption: "All 36 slides as in the presentation, with their animations. Use the buttons, or click a slide and use the arrow keys; Notes shows what is said on each slide (English, then Vietnamese). The download opens in any browser, no account needed."
+sl_deck_caption: "All 38 slides, with their animations. Use the buttons, or click a slide and use the arrow keys; Notes shows what is said on each slide (English, then Vietnamese). The download opens in any browser, no account needed."
 
 stack_intro: "The yearly cost of the Facility, layer by layer, as a share of the amount borrowed. The sliders and switches on the left change it."
 stack:
@@ -159,7 +159,7 @@ vb:
 bank_note: "Thin but positive. The VIFC tax rate helps VGB Bank but is too small to change the borrower's price."
 
 mt_hub: "🗂️ Open the Project Hub"
-mt_report: "📄 Group report to submit to the lecturer"
+mt_report: "📄 Group report (revised 31/12/2026)"
 mt_report_note: "The same report as the one we submit, in Word and PDF. Student IDs are left out here because this app is public."
 mt_other: "📚 Other materials"
 mt_missing: "not found: copy it into materials/"
